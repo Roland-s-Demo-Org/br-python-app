@@ -1,17 +1,17 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = "==3.11.*"
 
 [[package]]
 name = "aiomysql"
 version = "0.2.0+aikido.3"
-source = { registry = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" }
+source = { registry = "https://pypi.aikido.io/d31fc8ec94e6da07d30" }
 dependencies = [
     { name = "pymysql" },
 ]
-sdist = { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/aiomysql/aiomysql-0.2.0+aikido.3.tar.gz", hash = "sha512:cca4839433abab914916f272c6bc1a230f4b0edc1b88502670574584f8186cfbada64464906b66990067a69d28b4cb445025f57c2b51ea8c50611f96f2b6c1fc", size = 115668, upload-time = "2026-10-05T15:11:15.378Z" }
+sdist = { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/aiomysql/aiomysql-0.2.0+aikido.3.tar.gz", hash = "sha256:a5cd4e9221cbdf2d1a7835a0f7f4ca6ea25502584eb064a656723e293aa3916f", size = 115668, upload-time = "2026-11-11T18:26:26Z" }
 wheels = [
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/aiomysql/aiomysql-0.2.0+aikido.3-py3-none-any.whl", hash = "sha512:3d801c7d7157c188c710638b1ea7f5a93002f7a8dec2246a0b31ace0cbd2805ca1320686e86496b95d86876c79acdb63e09f8fa2ac9642bd4c96950fc6c32bfa", size = 44602, upload-time = "2026-10-05T15:11:14.914Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/aiomysql/aiomysql-0.2.0+aikido.3-py3-none-any.whl", hash = "sha256:90ec9c4ba69b0d4309cfe17b0e6eff4b3ad08853eb50afc2f118f30e1da09972", size = 44602, upload-time = "2026-11-11T18:26:24Z" },
 ]
 
 [[package]]
@@ -39,23 +39,23 @@ wheels = [
 [[package]]
 name = "asteval"
 version = "1.0.5+aikido.2"
-source = { registry = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" }
-sdist = { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/asteval/asteval-1.0.5+aikido.2.tar.gz", hash = "sha512:062eb787c9511e70d1811ce4287931c76f724b72c17613a2bc0975e34f51835b82ba35feffa4506f683beceb2a468af09e75b1e119507b0838b81885e037cc83", size = 51417, upload-time = "2026-06-03T14:48:48.833Z" }
+source = { registry = "https://pypi.aikido.io/d31fc8ec94e6da07d30" }
+sdist = { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/asteval/asteval-1.0.5+aikido.2.tar.gz", hash = "sha256:39c94eadbe4a234c577052dfa5182f2b95ae2fa2d70b6a51ffe20df5623bb89b", size = 51417, upload-time = "2026-11-11T18:28:46Z" }
 wheels = [
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/asteval/asteval-1.0.5+aikido.2-py3-none-any.whl", hash = "sha512:f1e9f4bd827822dba848b7e2912d04537e7e4fd8482ad12538189b189d77bf713826c34b4e7cf529829054423cb97e81b0334867804ebb1a405bbe58410fa3e4", size = 22283, upload-time = "2026-06-03T14:48:48.833Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/asteval/asteval-1.0.5+aikido.2-py3-none-any.whl", hash = "sha256:c908047630a7c763ef72e06341fd974d5ba0a3b258134a45f097e838e0f6dd15", size = 22283, upload-time = "2026-11-11T18:28:44Z" },
 ]
 
 [[package]]
 name = "authlib"
 version = "1.7.0+aikido.2"
-source = { registry = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" }
+source = { registry = "https://pypi.aikido.io/d31fc8ec94e6da07d30" }
 dependencies = [
     { name = "cryptography" },
     { name = "joserfc" },
 ]
-sdist = { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/authlib/Authlib-1.7.0+aikido.2.tar.gz", hash = "sha512:d5e192355d3eb4a6d686420ffb3eaf0b102e800be71b1385196b79c1fbca7e35cbc35f8dce91ee102fcde66ca21844940ef89746730d7c719494222a7e9a740a", size = 175945, upload-time = "2026-08-03T13:56:01.187Z" }
+sdist = { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/authlib/Authlib-1.7.0+aikido.2.tar.gz", hash = "sha256:92d406daf08a604d4e2383daf546de95cfd817cf5132ffc894c47db46e259c02", size = 175945, upload-time = "2026-11-11T18:30:35Z" }
 wheels = [
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/authlib/Authlib-1.7.0+aikido.2-py2.py3-none-any.whl", hash = "sha512:210fcd28fa24180ba85721e98611d18a1933c37b1fd83257d24ad777c606caf556006d955b046514f1e46b007c3ac25d2c1ef5f4e21a3fba42c056561ed7b5f4", size = 258885, upload-time = "2026-08-03T13:56:00.455Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/authlib/Authlib-1.7.0+aikido.2-py2.py3-none-any.whl", hash = "sha256:e93721c807baf4b41687c1f05c24fe03eb7958647aa408a74a39a57d7cab7a92", size = 258885, upload-time = "2026-11-11T18:30:33Z" },
 ]
 
 [[package]]
@@ -124,7 +124,7 @@ wheels = [
 [[package]]
 name = "black"
 version = "26.1.0+aikido.2"
-source = { registry = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" }
+source = { registry = "https://pypi.aikido.io/d31fc8ec94e6da07d30" }
 dependencies = [
     { name = "click" },
     { name = "mypy-extensions" },
@@ -133,9 +133,9 @@ dependencies = [
     { name = "platformdirs" },
     { name = "pytokens" },
 ]
-sdist = { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/black/black-26.1.0+aikido.2.tar.gz", hash = "sha512:8e0aa5d27afe1c1920b1b94c5a61d53d33f344551bf44e0ac4cbd4b44c864297e5c74bb35d05d098434e4525dd60448f14f16e587536e43e8840ed6b64c5be4e", size = 893318, upload-time = "2026-06-03T14:51:02.785Z" }
+sdist = { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/black/black-26.1.0+aikido.2.tar.gz", hash = "sha256:01443b0c57df276cfe97a123da8f42d147edd3c512fcef4d1535d02b38c07e3b", size = 893318, upload-time = "2026-11-11T18:32:18Z" }
 wheels = [
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/black/black-26.1.0+aikido.2-py3-none-any.whl", hash = "sha512:a6007ca9558c6825e75ffd4920071f61d43023cffe3dbff7d872d86cd51f1f6b128b6b31b96389bda454279b001f4e0cc86a9b3fa56d0e9fa910e5ede633b910", size = 204279, upload-time = "2026-06-03T14:51:02.785Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/black/black-26.1.0+aikido.2-py3-none-any.whl", hash = "sha256:53840ac94749d87779bdae931ed3ffd6a6f9d91bcb6b12940a5d88d88366181d", size = 204279, upload-time = "2026-11-11T18:32:14Z" },
 ]
 
 [[package]]
@@ -213,76 +213,76 @@ dependencies = [
 
 [package.metadata]
 requires-dist = [
-    { name = "aiomysql", specifier = "==0.2.0+aikido.3", index = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" },
-    { name = "asteval", specifier = "==1.0.5+aikido.2", index = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" },
-    { name = "authlib", specifier = "==1.7.0+aikido.2", index = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" },
-    { name = "black", specifier = "==26.1.0+aikido.2", index = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" },
-    { name = "brotli", specifier = "==1.1.0+aikido.6", index = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" },
-    { name = "certifi", specifier = "==2023.11.17+aikido.2", index = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" },
-    { name = "cryptography", specifier = "==49.0.0+aikido.3", index = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" },
-    { name = "ddtrace", marker = "sys_platform == 'linux'", specifier = "==4.8.0+aikido.1", index = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" },
-    { name = "ecdsa", specifier = "==0.19.1+aikido.5", index = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" },
-    { name = "eventlet", specifier = "==0.33.1+aikido.2", index = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" },
-    { name = "filelock", specifier = "==3.20.2+aikido.2", index = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" },
-    { name = "flask", specifier = "==3.1.2+aikido.3", index = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" },
-    { name = "flask-cors", specifier = "==3.0.10+aikido.2", index = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" },
-    { name = "future", specifier = "==1.0.0+aikido.1", index = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" },
-    { name = "h11", specifier = "==0.14.0+aikido.2", index = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" },
-    { name = "h2", specifier = "==4.2.0+aikido.2", index = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" },
-    { name = "httplib2", specifier = "==0.31.2+aikido.2", index = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" },
-    { name = "idna", specifier = "==3.14+aikido.1", index = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" },
-    { name = "jaraco-context", specifier = "==5.3.0+aikido.7", index = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" },
-    { name = "jinja2", specifier = "==3.1.5+aikido.2", index = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" },
-    { name = "joserfc", specifier = "==1.6.7+aikido.1", index = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" },
-    { name = "jwcrypto", specifier = "==1.4+aikido.2", index = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" },
-    { name = "lxml", specifier = "==6.0.4+aikido.5", index = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" },
-    { name = "markdown", specifier = "==3.4.4+aikido.1", index = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" },
-    { name = "markdown-it-py", specifier = "==2.1.0+aikido.5", index = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" },
-    { name = "marshmallow", specifier = "==3.21.3+aikido.1", index = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" },
-    { name = "msgpack", specifier = "==1.2.0+aikido.2", index = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" },
-    { name = "multipart", specifier = "==1.2.1+aikido.2", index = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" },
-    { name = "numexpr", specifier = "==2.8.4+aikido.4", index = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" },
-    { name = "opentelemetry-instrumentation", specifier = "==0.36b0+aikido.1", index = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" },
-    { name = "orjson", specifier = "==3.11.5+aikido.4", index = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" },
-    { name = "paramiko", specifier = "==2.8.1+aikido.1", index = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" },
-    { name = "pdfminer-six", specifier = "==20240706+aikido.2", index = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" },
-    { name = "pillow", specifier = "==12.2.0+aikido.7", index = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" },
-    { name = "pip", specifier = "==26.1.1+aikido.1", index = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" },
-    { name = "protobuf", specifier = "==6.31.1+aikido.5", index = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" },
-    { name = "pyasn1", specifier = "==0.6.3+aikido.3", index = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" },
-    { name = "pydantic-settings", specifier = "==2.14.0+aikido.1", index = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" },
-    { name = "pygments", specifier = "==2.12.0+aikido.3", index = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" },
-    { name = "pymysql", specifier = "==1.1.0+aikido.2", index = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" },
-    { name = "pynacl", specifier = "==1.5.0+aikido.7", index = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" },
-    { name = "pypdf2", specifier = "==3.0.1+aikido.2", index = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" },
-    { name = "pytest", specifier = "==9.0.2+aikido.3", index = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" },
-    { name = "python-dotenv", specifier = "==1.2.1+aikido.3", index = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" },
-    { name = "python-engineio", specifier = "==4.13.1+aikido.1", index = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" },
-    { name = "python-multipart", specifier = "==0.0.29+aikido.3", index = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" },
-    { name = "python-socketio", specifier = "==5.16.1+aikido.1", index = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" },
-    { name = "setuptools", specifier = "==79.0.1+aikido.2", index = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" },
-    { name = "soupsieve", specifier = "==2.8.3+aikido.1", index = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" },
-    { name = "starlette", specifier = "==1.3.0+aikido.1", index = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" },
-    { name = "telnyx", specifier = "==4.88.1+aikido.2", index = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" },
-    { name = "ujson", specifier = "==5.12.1+aikido.3", index = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" },
-    { name = "urllib3", specifier = "==2.0.7" },
-    { name = "uv", marker = "sys_platform == 'linux'", specifier = "==0.11.11+aikido.1", index = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" },
-    { name = "werkzeug", specifier = "==3.1.3+aikido.4", index = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" },
-    { name = "wheel", specifier = "==0.45.1+aikido.6", index = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" },
-    { name = "zipp", specifier = "==3.17.0+aikido.2", index = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" },
+    { name = "aiomysql", specifier = "==0.2.0+aikido.3", index = "https://pypi.aikido.io/d31fc8ec94e6da07d30" },
+    { name = "asteval", specifier = "==1.0.5+aikido.2", index = "https://pypi.aikido.io/d31fc8ec94e6da07d30" },
+    { name = "authlib", specifier = "==1.7.0+aikido.2", index = "https://pypi.aikido.io/d31fc8ec94e6da07d30" },
+    { name = "black", specifier = "==26.1.0+aikido.2", index = "https://pypi.aikido.io/d31fc8ec94e6da07d30" },
+    { name = "brotli", specifier = "==1.1.0+aikido.6", index = "https://pypi.aikido.io/d31fc8ec94e6da07d30" },
+    { name = "certifi", specifier = "==2023.11.17+aikido.2", index = "https://pypi.aikido.io/d31fc8ec94e6da07d30" },
+    { name = "cryptography", specifier = "==49.0.0+aikido.3", index = "https://pypi.aikido.io/d31fc8ec94e6da07d30" },
+    { name = "ddtrace", marker = "sys_platform == 'linux'", specifier = "==4.8.0+aikido.1", index = "https://pypi.aikido.io/d31fc8ec94e6da07d30" },
+    { name = "ecdsa", specifier = "==0.19.1+aikido.5", index = "https://pypi.aikido.io/d31fc8ec94e6da07d30" },
+    { name = "eventlet", specifier = "==0.33.1+aikido.2", index = "https://pypi.aikido.io/d31fc8ec94e6da07d30" },
+    { name = "filelock", specifier = "==3.20.2+aikido.2", index = "https://pypi.aikido.io/d31fc8ec94e6da07d30" },
+    { name = "flask", specifier = "==3.1.2+aikido.3", index = "https://pypi.aikido.io/d31fc8ec94e6da07d30" },
+    { name = "flask-cors", specifier = "==3.0.10+aikido.2", index = "https://pypi.aikido.io/d31fc8ec94e6da07d30" },
+    { name = "future", specifier = "==1.0.0+aikido.1", index = "https://pypi.aikido.io/d31fc8ec94e6da07d30" },
+    { name = "h11", specifier = "==0.14.0+aikido.2", index = "https://pypi.aikido.io/d31fc8ec94e6da07d30" },
+    { name = "h2", specifier = "==4.2.0+aikido.2", index = "https://pypi.aikido.io/d31fc8ec94e6da07d30" },
+    { name = "httplib2", specifier = "==0.31.2+aikido.2", index = "https://pypi.aikido.io/d31fc8ec94e6da07d30" },
+    { name = "idna", specifier = "==3.14+aikido.1", index = "https://pypi.aikido.io/d31fc8ec94e6da07d30" },
+    { name = "jaraco-context", specifier = "==5.3.0+aikido.7", index = "https://pypi.aikido.io/d31fc8ec94e6da07d30" },
+    { name = "jinja2", specifier = "==3.1.5+aikido.2", index = "https://pypi.aikido.io/d31fc8ec94e6da07d30" },
+    { name = "joserfc", specifier = "==1.6.7+aikido.1", index = "https://pypi.aikido.io/d31fc8ec94e6da07d30" },
+    { name = "jwcrypto", specifier = "==1.4+aikido.2", index = "https://pypi.aikido.io/d31fc8ec94e6da07d30" },
+    { name = "lxml", specifier = "==6.0.4+aikido.5", index = "https://pypi.aikido.io/d31fc8ec94e6da07d30" },
+    { name = "markdown", specifier = "==3.4.4+aikido.2", index = "https://pypi.aikido.io/d31fc8ec94e6da07d30" },
+    { name = "markdown-it-py", specifier = "==2.1.0+aikido.5", index = "https://pypi.aikido.io/d31fc8ec94e6da07d30" },
+    { name = "marshmallow", specifier = "==3.21.3+aikido.1", index = "https://pypi.aikido.io/d31fc8ec94e6da07d30" },
+    { name = "msgpack", specifier = "==1.2.0+aikido.2", index = "https://pypi.aikido.io/d31fc8ec94e6da07d30" },
+    { name = "multipart", specifier = "==1.2.1+aikido.2", index = "https://pypi.aikido.io/d31fc8ec94e6da07d30" },
+    { name = "numexpr", specifier = "==2.8.4+aikido.4", index = "https://pypi.aikido.io/d31fc8ec94e6da07d30" },
+    { name = "opentelemetry-instrumentation", specifier = "==0.36b0+aikido.1", index = "https://pypi.aikido.io/d31fc8ec94e6da07d30" },
+    { name = "orjson", specifier = "==3.11.5+aikido.4", index = "https://pypi.aikido.io/d31fc8ec94e6da07d30" },
+    { name = "paramiko", specifier = "==2.8.1+aikido.1", index = "https://pypi.aikido.io/d31fc8ec94e6da07d30" },
+    { name = "pdfminer-six", specifier = "==20240706+aikido.2", index = "https://pypi.aikido.io/d31fc8ec94e6da07d30" },
+    { name = "pillow", specifier = "==12.2.0+aikido.7", index = "https://pypi.aikido.io/d31fc8ec94e6da07d30" },
+    { name = "pip", specifier = "==26.1.1+aikido.1", index = "https://pypi.aikido.io/d31fc8ec94e6da07d30" },
+    { name = "protobuf", specifier = "==6.31.1+aikido.5", index = "https://pypi.aikido.io/d31fc8ec94e6da07d30" },
+    { name = "pyasn1", specifier = "==0.6.3+aikido.3", index = "https://pypi.aikido.io/d31fc8ec94e6da07d30" },
+    { name = "pydantic-settings", specifier = "==2.14.0+aikido.1", index = "https://pypi.aikido.io/d31fc8ec94e6da07d30" },
+    { name = "pygments", specifier = "==2.12.0+aikido.3", index = "https://pypi.aikido.io/d31fc8ec94e6da07d30" },
+    { name = "pymysql", specifier = "==1.1.0+aikido.2", index = "https://pypi.aikido.io/d31fc8ec94e6da07d30" },
+    { name = "pynacl", specifier = "==1.5.0+aikido.7", index = "https://pypi.aikido.io/d31fc8ec94e6da07d30" },
+    { name = "pypdf2", specifier = "==3.0.1+aikido.2", index = "https://pypi.aikido.io/d31fc8ec94e6da07d30" },
+    { name = "pytest", specifier = "==9.0.2+aikido.3", index = "https://pypi.aikido.io/d31fc8ec94e6da07d30" },
+    { name = "python-dotenv", specifier = "==1.2.1+aikido.3", index = "https://pypi.aikido.io/d31fc8ec94e6da07d30" },
+    { name = "python-engineio", specifier = "==4.13.1+aikido.1", index = "https://pypi.aikido.io/d31fc8ec94e6da07d30" },
+    { name = "python-multipart", specifier = "==0.0.29+aikido.3", index = "https://pypi.aikido.io/d31fc8ec94e6da07d30" },
+    { name = "python-socketio", specifier = "==5.16.1+aikido.1", index = "https://pypi.aikido.io/d31fc8ec94e6da07d30" },
+    { name = "setuptools", specifier = "==79.0.1+aikido.2", index = "https://pypi.aikido.io/d31fc8ec94e6da07d30" },
+    { name = "soupsieve", specifier = "==2.8.3+aikido.2", index = "https://pypi.aikido.io/d31fc8ec94e6da07d30" },
+    { name = "starlette", specifier = "==1.3.0+aikido.1", index = "https://pypi.aikido.io/d31fc8ec94e6da07d30" },
+    { name = "telnyx", specifier = "==4.88.1+aikido.2", index = "https://pypi.aikido.io/d31fc8ec94e6da07d30" },
+    { name = "ujson", specifier = "==5.12.1+aikido.3", index = "https://pypi.aikido.io/d31fc8ec94e6da07d30" },
+    { name = "urllib3", specifier = "==2.0.7+aikido.6", index = "https://pypi.aikido.io/d31fc8ec94e6da07d30" },
+    { name = "uv", marker = "sys_platform == 'linux'", specifier = "==0.11.11+aikido.1", index = "https://pypi.aikido.io/d31fc8ec94e6da07d30" },
+    { name = "werkzeug", specifier = "==3.1.3+aikido.4", index = "https://pypi.aikido.io/d31fc8ec94e6da07d30" },
+    { name = "wheel", specifier = "==0.45.1+aikido.6", index = "https://pypi.aikido.io/d31fc8ec94e6da07d30" },
+    { name = "zipp", specifier = "==3.17.0+aikido.2", index = "https://pypi.aikido.io/d31fc8ec94e6da07d30" },
 ]
 
 [[package]]
 name = "brotli"
 version = "1.1.0+aikido.6"
-source = { registry = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" }
-sdist = { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/brotli/Brotli-1.1.0+aikido.6.tar.gz", hash = "sha512:b4e41d5ffea04de2d45a91d872a6207f0384b1a5698c1c0b99b5d291e3c77fe43ce8c12e94bdf37f0742961334c721c428508655d9a9a14b11e058a1a2f5a0f8", size = 7373143, upload-time = "2026-10-09T12:14:02.221Z" }
+source = { registry = "https://pypi.aikido.io/d31fc8ec94e6da07d30" }
+sdist = { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/brotli/Brotli-1.1.0+aikido.6.tar.gz", hash = "sha256:3457d807777197a11cc1da04c3b1b63e05221802cde75bf94b5939e421af7473", size = 7373143, upload-time = "2026-11-11T18:31:52Z" }
 wheels = [
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/brotli/Brotli-1.1.0+aikido.6-cp311-cp311-macosx_10_9_universal2.whl", hash = "sha512:e46201b2d0e55920f945f8cbdfb4bca9ac7bbaa1070c95923c4b84a642aad3db7ace60c90f6be3a71ac59539ec9e2d0ddf62e0391d7af1b6bbb7e07797ba556f", size = 832930, upload-time = "2026-10-09T12:13:55.301Z" },
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/brotli/Brotli-1.1.0+aikido.6-cp311-cp311-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha512:6f999269fdebfe2c7c2017e0f54846e529759be70f3f36d8ff54e2fe5a1888d176095874cf74bbdf087be5d050e53dd3747c1e8a21acdaadf2b71c72de63c2ea", size = 3019379, upload-time = "2026-10-09T12:13:55.706Z" },
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/brotli/Brotli-1.1.0+aikido.6-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl", hash = "sha512:524b6936b4f7421874ba757efd6f7b432167aac0f7e0b90da5bb93dd165917a58fa46f9df1c37f0d2d8ad79aee18b997d9e41b04e28251f44b1b206717ad5249", size = 3025083, upload-time = "2026-10-09T12:13:56.274Z" },
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/brotli/Brotli-1.1.0+aikido.6-cp311-cp311-musllinux_1_2_aarch64.whl", hash = "sha512:7fa5bc15f0c6e64b5f1942e017f0cc7854f06e23c4333c697f3ade132108afeb2ac36c5da82410a5c896e4d89f3dd04fea7d044e1974026c07f2d8f494bade4c", size = 3120316, upload-time = "2026-10-09T12:13:56.621Z" },
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/brotli/Brotli-1.1.0+aikido.6-cp311-cp311-musllinux_1_2_x86_64.whl", hash = "sha512:76eaa752ed2723992638924222a59209aeee768b680a869dfe7d3a521d87b24427cfb2966033e9622639a2fdeb7bdff1e4e1014688367de7ce1542fdc2ac5eb7", size = 3115927, upload-time = "2026-10-09T12:13:57.004Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/brotli/Brotli-1.1.0+aikido.6-cp311-cp311-macosx_10_9_universal2.whl", hash = "sha256:2aafe0ef71bcc4d40b993a47eae912a2d43b61e30d86dbe889d1c935eadd7f97", size = 832930, upload-time = "2026-11-11T18:30:27Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/brotli/Brotli-1.1.0+aikido.6-cp311-cp311-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:0a83aa13cb1ffed4ab9d803da762f4b305cf07cc982a445aa2c00505390f4c31", size = 3019379, upload-time = "2026-11-11T18:30:31Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/brotli/Brotli-1.1.0+aikido.6-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:45d26428a478133e41b6b87b85109e2580ff4092df97dd82617f36256e9a2fdb", size = 3025083, upload-time = "2026-11-11T18:30:34Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/brotli/Brotli-1.1.0+aikido.6-cp311-cp311-musllinux_1_2_aarch64.whl", hash = "sha256:1bd21f11cc78696a41f8f4b1e6885447fdfb054c7d3a5020848575b556decf73", size = 3120316, upload-time = "2026-11-11T18:30:40Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/brotli/Brotli-1.1.0+aikido.6-cp311-cp311-musllinux_1_2_x86_64.whl", hash = "sha256:76c4a1f37f01cab31d392672ef7ebacae905de935bd045a85d499344bf051413", size = 3115927, upload-time = "2026-11-11T18:30:49Z" },
 ]
 
 [[package]]
@@ -297,10 +297,10 @@ wheels = [
 [[package]]
 name = "certifi"
 version = "2023.11.17+aikido.2"
-source = { registry = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" }
-sdist = { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/certifi/certifi-2023.11.17+aikido.2.tar.gz", hash = "sha512:fd727273fe75e8dcacf50dabf3949eb533ac8c021f0e502f8a23e41cb38401566ea44371ec70f0393db0404fb96badd79d2ddb75fd598149a9f4ef2cb61f912a", size = 162257, upload-time = "2026-06-03T14:48:45.166Z" }
+source = { registry = "https://pypi.aikido.io/d31fc8ec94e6da07d30" }
+sdist = { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/certifi/certifi-2023.11.17+aikido.2.tar.gz", hash = "sha256:25fe930e4802fcb869245d56746e46f6acf506d975ffaddd67bb8848bdd75adc", size = 162257, upload-time = "2026-11-11T18:30:27Z" }
 wheels = [
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/certifi/certifi-2023.11.17+aikido.2-py3-none-any.whl", hash = "sha512:fe00c34c2787b6e5886018d398afe21d1af31c0a5616b5617c96ab72c7b3f1c02f16cb0f00ed123e1d95265802bae0aa6a1dab2918fdbf000d58c80daf8f3a86", size = 161232, upload-time = "2026-06-03T14:48:45.166Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/certifi/certifi-2023.11.17+aikido.2-py3-none-any.whl", hash = "sha256:e1ef4a778f9c89ffec50fc0457600646fb7c28cd35df5baa28c6b27c67df88ce", size = 161232, upload-time = "2026-11-11T18:30:24Z" },
 ]
 
 [[package]]
@@ -389,57 +389,57 @@ wheels = [
 [[package]]
 name = "cryptography"
 version = "49.0.0+aikido.3"
-source = { registry = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" }
+source = { registry = "https://pypi.aikido.io/d31fc8ec94e6da07d30" }
 dependencies = [
     { name = "cffi", marker = "platform_python_implementation != 'PyPy'" },
 ]
-sdist = { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/cryptography/cryptography-49.0.0+aikido.3.tar.gz", hash = "sha512:d580e10fb1e4ca83a079ca5cf16e76db575cf4519015a0e49318dd6a4be665e8b701a939b84dc7217be9b1f0dd1b8d332a1dc06aee42e3102fd9a9d862a5a5d4", size = 863795, upload-time = "2026-10-05T16:05:46.979Z" }
+sdist = { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/cryptography/cryptography-49.0.0+aikido.3.tar.gz", hash = "sha256:922fe23418d46a20619eae7da686693c6dc123976b6babc5d4c3e4056e5eb8ea", size = 863795, upload-time = "2026-11-11T19:31:51Z" }
 wheels = [
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/cryptography/cryptography-49.0.0+aikido.3-cp310-abi3-macosx_10_9_universal2.whl", hash = "sha512:1e9621cc81c5aca6cf81369b6b03b2bda43b1c7f04ed845e56704808aae02f2b43bfe63d3148962569e9d7305368e6713ccfe2594a7a935f40434bb50656497a", size = 7142445, upload-time = "2026-10-05T16:05:36.02Z" },
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/cryptography/cryptography-49.0.0+aikido.3-cp310-abi3-manylinux_2_34_aarch64.whl", hash = "sha512:7014e854d10af5ba862b304d4cd40636458c0e856d7fcdd11689e64725bc35234c7e9ea305bafd098d530f36e437e5c1364e934b2ec8db225f36667f3c6062fb", size = 4260314, upload-time = "2026-10-05T16:05:36.319Z" },
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/cryptography/cryptography-49.0.0+aikido.3-cp310-abi3-manylinux_2_34_x86_64.whl", hash = "sha512:83b05ebefe6fa6313204517ee7eb3d771096d47a21df90dabbf8b16c199e3e74fe7f42c2909c0162a9ca15033614d78dd6fa67e60165b4e3ff300feedeb3eef6", size = 4377005, upload-time = "2026-10-05T16:05:36.69Z" },
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/cryptography/cryptography-49.0.0+aikido.3-cp310-abi3-musllinux_1_2_aarch64.whl", hash = "sha512:9c47fd57d7a3a70a8f462c5c5558d735876fab27bafe0d5cb5ee9ac9a8c2508b41f95bd8583b4d50efc2b987cef18ec85b0a63ee384d825238e584359f729ac1", size = 4379852, upload-time = "2026-10-05T16:05:36.997Z" },
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/cryptography/cryptography-49.0.0+aikido.3-cp310-abi3-musllinux_1_2_x86_64.whl", hash = "sha512:02b2f9c563f782a196678e64e9f51f5d229ff6621fe7a8c3f9194cca2ade319e9c6f2c407e1cb2a7a3e6bc9199e5237fd2e814383f62ed223369f19d0f62a484", size = 4631993, upload-time = "2026-10-05T16:05:37.476Z" },
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/cryptography/cryptography-49.0.0+aikido.3-cp311-abi3-macosx_10_9_universal2.whl", hash = "sha512:d50d25df71e0cdb4a63c19977c1db7c3579fd6da33f4c90035807f2f0f5bc44baf9d648dd960ca561ff64667c8a9b70e865b0462a27a955632addcb8a8232bba", size = 7182154, upload-time = "2026-10-05T16:05:37.954Z" },
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/cryptography/cryptography-49.0.0+aikido.3-cp311-abi3-manylinux_2_34_aarch64.whl", hash = "sha512:cf00ad44b2010f0e8d031332ff0e03b732420703449edf7f7cf24ebffb35da33e26d6331c96f62e0e5ab447f702e791b3b96a73cd28dccf1b7600d3914f66512", size = 4269475, upload-time = "2026-10-05T16:05:38.349Z" },
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/cryptography/cryptography-49.0.0+aikido.3-cp311-abi3-manylinux_2_34_x86_64.whl", hash = "sha512:f73ad55a5b32c1f7158995aa276c843b13e4a231c0b81352e5e7720b8d0937e5383aeb5c9b856c95f5b39e88e9f3f422c6bc0fc9fba08b9270cf1c9b72b478a6", size = 4393936, upload-time = "2026-10-05T16:05:38.649Z" },
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/cryptography/cryptography-49.0.0+aikido.3-cp311-abi3-musllinux_1_2_aarch64.whl", hash = "sha512:f131513133587bbe901684810fc4f6dde60dfe68730a26b20edd143477274f058115d7e7c8597a1430cbb75999af7932ecbdd8b5593ab858be393d3408e74469", size = 4389566, upload-time = "2026-10-05T16:05:38.921Z" },
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/cryptography/cryptography-49.0.0+aikido.3-cp311-abi3-musllinux_1_2_x86_64.whl", hash = "sha512:4d9317972a1263c5348f7b993341e25f40eb517c65197d91c92a4676651018e2c6eb1da0f3e2aca3c884fddcbfd5035b48f51875a13ed5db26e7a311bdab8f48", size = 4643158, upload-time = "2026-10-05T16:05:39.218Z" },
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/cryptography/cryptography-49.0.0+aikido.3-cp312-abi3-macosx_10_9_universal2.whl", hash = "sha512:39a6df12ea026d542695a2a17c28ee801a428b83ac9cecb2d6af0900289274ba2c9cb75824362c0cbcdd9b5d2de227fbffe3e32dfeed875f47b98165412da616", size = 7200420, upload-time = "2026-10-05T16:05:39.58Z" },
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/cryptography/cryptography-49.0.0+aikido.3-cp312-abi3-manylinux_2_34_aarch64.whl", hash = "sha512:00b885838b3c19f75685428e3ac26d8d0fce000c50938c22c91ac823badaadff1ceae9c62942acbbd2f8e5d14f49bf831b46d4e5a3b18f4ad17d148ef6b2f8da", size = 4260995, upload-time = "2026-10-05T16:05:40.029Z" },
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/cryptography/cryptography-49.0.0+aikido.3-cp312-abi3-manylinux_2_34_x86_64.whl", hash = "sha512:caaf05c8db34d2e0c393783b0a05243f6e2dd12ad01e1c17e0bb789996a683d00d81f7264bba20b9f1f589fe7c68beb98a23661d6c3d9cb564fb8edf0f4cdcf5", size = 4373875, upload-time = "2026-10-05T16:05:40.369Z" },
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/cryptography/cryptography-49.0.0+aikido.3-cp312-abi3-musllinux_1_2_aarch64.whl", hash = "sha512:ff89ff2a6139f44ec238d94829bc78c213cfda763cc010762cb529cd6f2c7ca4f6fbd3a049d934c889b9ba17aed98a8ce8244cf421dd7e428fff1dc47581d766", size = 4381473, upload-time = "2026-10-05T16:05:40.691Z" },
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/cryptography/cryptography-49.0.0+aikido.3-cp312-abi3-musllinux_1_2_x86_64.whl", hash = "sha512:281e82a5ace6390fc84ffd4e2c7b957bbf297422bd3f60ceb588e15eb260dc1fc105576e9b3ea85d1825275032e305c489d44d7454067cb72080c8aa7293f523", size = 4627712, upload-time = "2026-10-05T16:05:41.063Z" },
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/cryptography/cryptography-49.0.0+aikido.3-cp313-abi3-macosx_10_9_universal2.whl", hash = "sha512:1a1afec4ad277cbde47314307ad3e38a014396981fe06753e4e8fab3aa8c72c4c60484db73193395398e6f2b89e013febc1071f8282d1791e4eea03f459a69e3", size = 7197692, upload-time = "2026-10-05T16:05:41.479Z" },
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/cryptography/cryptography-49.0.0+aikido.3-cp313-abi3-manylinux_2_34_aarch64.whl", hash = "sha512:bc5a04c6ec881e22730d2df02bf9c99adf6d0a904b130a9820a663c97954fd015aa183d7a2ccd40e2b5f5a7642050582ce2f6a513f397353bbc5a35a76d09226", size = 4253697, upload-time = "2026-10-05T16:05:41.947Z" },
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/cryptography/cryptography-49.0.0+aikido.3-cp313-abi3-manylinux_2_34_x86_64.whl", hash = "sha512:ea001b60d752c94e1b477716f929af638a01014b612fc2d572f1bc8116d3cce194924bf80e050ce9158854eacd252545c61413a5c89b343d72c5264cfb85ecb5", size = 4374844, upload-time = "2026-10-05T16:05:42.24Z" },
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/cryptography/cryptography-49.0.0+aikido.3-cp313-abi3-musllinux_1_2_aarch64.whl", hash = "sha512:9f05f38532d8c1ed3df00e326a1e09602744cf560e44e800059587b671b51bdc3fd7d6c8a5cfbea40474bfe91d5003feb70f3a2af3c076ecc4192892c84518ee", size = 4375282, upload-time = "2026-10-05T16:05:42.526Z" },
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/cryptography/cryptography-49.0.0+aikido.3-cp313-abi3-musllinux_1_2_x86_64.whl", hash = "sha512:5428c43c802904e56dadc9d91c803c1b22d707f61867489a18b4f349ae01d6d147e103a03461b66d5d852187fff2a1dc91fc8121e20ab7d32409f0984bebcae1", size = 4628611, upload-time = "2026-10-05T16:05:42.849Z" },
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/cryptography/cryptography-49.0.0+aikido.3-cp314-abi3-macosx_10_9_universal2.whl", hash = "sha512:229b63f0d3ee6d6819e1399495d3d7431ae2cae2c19784593fc834dbff79293c7175495f3cf02404a23834b37e004b8cf364e3da6b25d5f036c76ef831ee920b", size = 7198330, upload-time = "2026-10-05T16:05:43.397Z" },
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/cryptography/cryptography-49.0.0+aikido.3-cp314-abi3-manylinux_2_34_aarch64.whl", hash = "sha512:71d5798e9b708ace9b6e35accf69a4e2be23e73ba8b6e1accdeba3f426ea42f5a36d637c722cd34664a588af74b6edb97566257366b127774a2c5f24386d6d7b", size = 4255809, upload-time = "2026-10-05T16:05:43.727Z" },
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/cryptography/cryptography-49.0.0+aikido.3-cp314-abi3-manylinux_2_34_x86_64.whl", hash = "sha512:30afe1fc54a403bb2b4fecae3a0fb88247a460414d03bf79990ae29462fc07c323ca4171a267c7c545d9978eca2d51cfe0534c302058898b5e8829b913e1b50f", size = 4372900, upload-time = "2026-10-05T16:05:44.017Z" },
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/cryptography/cryptography-49.0.0+aikido.3-cp314-abi3-musllinux_1_2_aarch64.whl", hash = "sha512:4a6d8d48cdd38943197cd3b1b660ec4d22bda8a3f4a535eb569bc959480bc38d9e1751e9a998ccf2fa2733ee1fc82f3f535626af7035b837bf63f2192c4e0767", size = 4374675, upload-time = "2026-10-05T16:05:44.4Z" },
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/cryptography/cryptography-49.0.0+aikido.3-cp314-abi3-musllinux_1_2_x86_64.whl", hash = "sha512:4917db07358609b4c7747d6a90ef14b40e13e6c71ceb2488995bc7877b3727d79664ee74dae3cbbb613a5300a0cedfdaad3e78cc82c5eac86af39731c0f545b5", size = 4627641, upload-time = "2026-10-05T16:05:44.709Z" },
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/cryptography/cryptography-49.0.0+aikido.3-cp39-abi3-macosx_10_9_universal2.whl", hash = "sha512:c5bee4b23ddba53756f4b744fcd54b0398e099e49bbe6783c94bc473c0d30cd25cfab5d376a3673abf2ecaeaf2acc8a1849231156a8112fb5099e4554210aadf", size = 7161217, upload-time = "2026-10-05T16:05:45.083Z" },
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/cryptography/cryptography-49.0.0+aikido.3-cp39-abi3-manylinux_2_34_aarch64.whl", hash = "sha512:0a728295e2f5258167712c3a32d8145356686810d2f9cb8c9b0f0cc5f0431575e339163e78158f03d0217aeb1a00c019e9349e77634015aca2b57b7c4201043f", size = 4262860, upload-time = "2026-10-05T16:05:45.404Z" },
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/cryptography/cryptography-49.0.0+aikido.3-cp39-abi3-manylinux_2_34_x86_64.whl", hash = "sha512:c7fd2e0158861bbfa7fdc10ed1cf630bf4abc4084090c19ff23e416b9ce34eca3c500c82b2d8f16a8eda525cba83799be4d7408200885dfed60ba60d1945f22b", size = 4372789, upload-time = "2026-10-05T16:05:45.755Z" },
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/cryptography/cryptography-49.0.0+aikido.3-cp39-abi3-musllinux_1_2_aarch64.whl", hash = "sha512:ab48b10a2f470156a905cbebc6cb5886f09805944aebd626598f5face030251ded089c08cd3d9ca6af56a626aecaa5fbba6336bb3c17ef58cdc32acf7cfaf351", size = 4383490, upload-time = "2026-10-05T16:05:46.087Z" },
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/cryptography/cryptography-49.0.0+aikido.3-cp39-abi3-musllinux_1_2_x86_64.whl", hash = "sha512:066786680d9c6dc2493e0cc8ab8ba12bd7b822ceb0df6a69b1532a0e3038bee8aa77173300284da14e9548bb53b4031e3ba5448dc87e34c44389814a0ba39cfc", size = 4629351, upload-time = "2026-10-05T16:05:46.417Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/cryptography/cryptography-49.0.0+aikido.3-cp310-abi3-macosx_10_9_universal2.whl", hash = "sha256:9e30e9c1d67742c05d427097b8cbea8bae5199f7f3e5831991c961555f252682", size = 7142445, upload-time = "2026-11-11T19:30:08Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/cryptography/cryptography-49.0.0+aikido.3-cp310-abi3-manylinux_2_34_aarch64.whl", hash = "sha256:44cf678d44b43ee3135c680d81087418869ffe55b4667b6a2e910d866837d025", size = 4260314, upload-time = "2026-11-11T19:30:12Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/cryptography/cryptography-49.0.0+aikido.3-cp310-abi3-manylinux_2_34_x86_64.whl", hash = "sha256:2dc524db91d91098fcaebf2575c6b17d8b253f3031e9df59bc9d06b983d6f118", size = 4377005, upload-time = "2026-11-11T19:30:16Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/cryptography/cryptography-49.0.0+aikido.3-cp310-abi3-musllinux_1_2_aarch64.whl", hash = "sha256:2ba4163b6e0f656a1b63452b2765e4e4e9bfb6fa02bbfda4ac3b2817965ec6dd", size = 4379852, upload-time = "2026-11-11T19:30:19Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/cryptography/cryptography-49.0.0+aikido.3-cp310-abi3-musllinux_1_2_x86_64.whl", hash = "sha256:e99c72b39198be83b89e3388ef6efc4f342ee15eb0731d436802376772699738", size = 4631993, upload-time = "2026-11-11T19:30:23Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/cryptography/cryptography-49.0.0+aikido.3-cp311-abi3-macosx_10_9_universal2.whl", hash = "sha256:2d8c2922407d4fda210f3a82fcbe77f4a7627f372df47ce809299b277c167f87", size = 7182154, upload-time = "2026-11-11T19:30:26Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/cryptography/cryptography-49.0.0+aikido.3-cp311-abi3-manylinux_2_34_aarch64.whl", hash = "sha256:4f031697ade220992804ce2e4482eeb455621b1f2fefb2c8e8ea4c88e71f2690", size = 4269475, upload-time = "2026-11-11T19:30:29Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/cryptography/cryptography-49.0.0+aikido.3-cp311-abi3-manylinux_2_34_x86_64.whl", hash = "sha256:ca5f780762e438825878a4a7a4915ce09d54138e279c052075114083cf421448", size = 4393936, upload-time = "2026-11-11T19:30:32Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/cryptography/cryptography-49.0.0+aikido.3-cp311-abi3-musllinux_1_2_aarch64.whl", hash = "sha256:ab28b5ab299fc1f21cc8f0b420fd04b4dcf74d5110445f8792f8631f78b9101e", size = 4389566, upload-time = "2026-11-11T19:30:36Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/cryptography/cryptography-49.0.0+aikido.3-cp311-abi3-musllinux_1_2_x86_64.whl", hash = "sha256:118278e8b328e700f0fe8be4ad90f3b36fc452cc83662630122947991b43e815", size = 4643158, upload-time = "2026-11-11T19:30:39Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/cryptography/cryptography-49.0.0+aikido.3-cp312-abi3-macosx_10_9_universal2.whl", hash = "sha256:b11740b53556db069916604b2416719cb0be698229ef78213ab4907605d1bff7", size = 7200420, upload-time = "2026-11-11T19:30:42Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/cryptography/cryptography-49.0.0+aikido.3-cp312-abi3-manylinux_2_34_aarch64.whl", hash = "sha256:000e98c6e91d654b4efd8207f85614295f42ce07dd677071642df37e841f65ec", size = 4260995, upload-time = "2026-11-11T19:30:45Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/cryptography/cryptography-49.0.0+aikido.3-cp312-abi3-manylinux_2_34_x86_64.whl", hash = "sha256:01e855d5ca89ad9c3706b3734372c0c5ea6606b81307f50a57aad2ddcc23be93", size = 4373875, upload-time = "2026-11-11T19:30:49Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/cryptography/cryptography-49.0.0+aikido.3-cp312-abi3-musllinux_1_2_aarch64.whl", hash = "sha256:2b49bbbbf90c46a5b07f86794d7ec31355c744ff34c6851ab9d8381064a6521f", size = 4381473, upload-time = "2026-11-11T19:30:52Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/cryptography/cryptography-49.0.0+aikido.3-cp312-abi3-musllinux_1_2_x86_64.whl", hash = "sha256:a7215cd68348216b5e664b41444f8d4935f35bf3f40b043dfcd0cb027ead26b2", size = 4627712, upload-time = "2026-11-11T19:30:55Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/cryptography/cryptography-49.0.0+aikido.3-cp313-abi3-macosx_10_9_universal2.whl", hash = "sha256:38028d033efde6814b79d5b25b7341bcce0c2240d35e1732d138d2490c4ab529", size = 7197692, upload-time = "2026-11-11T19:30:58Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/cryptography/cryptography-49.0.0+aikido.3-cp313-abi3-manylinux_2_34_aarch64.whl", hash = "sha256:15a5d2c939e92aa94fee5b67ca746a5763b9cfd9a6ecb14dfbee0f65475cc2a8", size = 4253697, upload-time = "2026-11-11T19:31:02Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/cryptography/cryptography-49.0.0+aikido.3-cp313-abi3-manylinux_2_34_x86_64.whl", hash = "sha256:a97ef342040ee8530200c274484b2dcdaef3b7e4030160d1882a5291ec13c734", size = 4374844, upload-time = "2026-11-11T19:31:05Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/cryptography/cryptography-49.0.0+aikido.3-cp313-abi3-musllinux_1_2_aarch64.whl", hash = "sha256:656272a9494ea9a3b8127cbf3ab8a4c152ccd4de28d19decf71710b5775545b9", size = 4375282, upload-time = "2026-11-11T19:31:08Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/cryptography/cryptography-49.0.0+aikido.3-cp313-abi3-musllinux_1_2_x86_64.whl", hash = "sha256:815df1195e1714d43b14164cbfbdd753c51d3fd6ba523d7465a18450732a0f0b", size = 4628611, upload-time = "2026-11-11T19:31:11Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/cryptography/cryptography-49.0.0+aikido.3-cp314-abi3-macosx_10_9_universal2.whl", hash = "sha256:8bfaacc7232a362a96e031b8b34864a895aea2858e2083089f0d7197c0c9d8b5", size = 7198330, upload-time = "2026-11-11T19:31:15Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/cryptography/cryptography-49.0.0+aikido.3-cp314-abi3-manylinux_2_34_aarch64.whl", hash = "sha256:7491acd18eaad9d6ecf49b3ca9b4a915ca45f417b1c553f33957c37ef111ba3a", size = 4255809, upload-time = "2026-11-11T19:31:18Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/cryptography/cryptography-49.0.0+aikido.3-cp314-abi3-manylinux_2_34_x86_64.whl", hash = "sha256:eb5b3b97122358aee4a0e6b653e259ec63842016e6a2f764b4a9629c147f7326", size = 4372900, upload-time = "2026-11-11T19:31:22Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/cryptography/cryptography-49.0.0+aikido.3-cp314-abi3-musllinux_1_2_aarch64.whl", hash = "sha256:fbf2a329fcb24205cca9d363c93dbe549fef576f89b7004b8595b34b843c5d44", size = 4374675, upload-time = "2026-11-11T19:31:25Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/cryptography/cryptography-49.0.0+aikido.3-cp314-abi3-musllinux_1_2_x86_64.whl", hash = "sha256:3065fd407db58fec6e08bcc1025674e168deff83e2d41c94f2b9769c6d00c088", size = 4627641, upload-time = "2026-11-11T19:31:28Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/cryptography/cryptography-49.0.0+aikido.3-cp39-abi3-macosx_10_9_universal2.whl", hash = "sha256:e91a4411c45397617f840c44c2d1183589f1c15118498570defe5e6d877a8cfc", size = 7161217, upload-time = "2026-11-11T19:31:32Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/cryptography/cryptography-49.0.0+aikido.3-cp39-abi3-manylinux_2_34_aarch64.whl", hash = "sha256:22c78373e354a8bb4d7f3fb06a67a321c6a22b9ddf776846ee20a5f8a9111c3b", size = 4262860, upload-time = "2026-11-11T19:31:35Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/cryptography/cryptography-49.0.0+aikido.3-cp39-abi3-manylinux_2_34_x86_64.whl", hash = "sha256:69ff9d852818ccb2da7e7d10db6a77b38351b3d44c79e9112fca5914e4448817", size = 4372789, upload-time = "2026-11-11T19:31:42Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/cryptography/cryptography-49.0.0+aikido.3-cp39-abi3-musllinux_1_2_aarch64.whl", hash = "sha256:5c8e4fd5f9b7c92f0315bd3e0623864c878017fb24dc29a6af42332f89486ff2", size = 4383490, upload-time = "2026-11-11T19:31:45Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/cryptography/cryptography-49.0.0+aikido.3-cp39-abi3-musllinux_1_2_x86_64.whl", hash = "sha256:9ba4e43db836703f3ff810c14df87d4f0139d3c7a4392f3a9550e5616501fa8a", size = 4629351, upload-time = "2026-11-11T19:31:48Z" },
 ]
 
 [[package]]
 name = "ddtrace"
 version = "4.8.0+aikido.1"
-source = { registry = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" }
+source = { registry = "https://pypi.aikido.io/d31fc8ec94e6da07d30" }
 dependencies = [
     { name = "bytecode" },
     { name = "envier" },
     { name = "opentelemetry-api" },
     { name = "wrapt" },
 ]
-sdist = { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/ddtrace/ddtrace-4.8.0+aikido.1.tar.gz", hash = "sha512:52192195c81a3d2ac9f9f34811ba596c1067139bae8888fb38ae570a77013aa962e074f2cd77e93de1124a14abd1618944ddafc4f93c34a81ca31c56eaa0e6aa", size = 2279947, upload-time = "2026-07-24T05:36:03.134Z" }
+sdist = { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/ddtrace/ddtrace-4.8.0+aikido.1.tar.gz", hash = "sha256:920c52b6f4b16310efa785afc794cb030eb59ba3a33f70729786418d739c4ed1", size = 2279947, upload-time = "2026-11-11T18:34:59Z" }
 wheels = [
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/ddtrace/ddtrace-4.8.0+aikido.1-cp311-cp311-manylinux_2_28_x86_64.whl", hash = "sha512:0364f545eff5a55b5a51194a0c4b0835184a15fede21de76adcff2c58485f5d0adf9e3081839aba6f020f454e70f8ee7ddc1a2789c4b5fe3cfdd78c373ad84bc", size = 43863275, upload-time = "2026-07-24T05:35:59.575Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/ddtrace/ddtrace-4.8.0+aikido.1-cp311-cp311-manylinux_2_28_x86_64.whl", hash = "sha256:57e4b8c2650d55e061427345072179444bffbfebde483876b84427c85e669d26", size = 43863275, upload-time = "2026-11-11T18:34:52Z" },
 ]
 
 [[package]]
@@ -475,13 +475,13 @@ wheels = [
 [[package]]
 name = "ecdsa"
 version = "0.19.1+aikido.5"
-source = { registry = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" }
+source = { registry = "https://pypi.aikido.io/d31fc8ec94e6da07d30" }
 dependencies = [
     { name = "six" },
 ]
-sdist = { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/ecdsa/ecdsa-0.19.1+aikido.5.tar.gz", hash = "sha512:f7ea412192daf2067fa79c984e4a3431f18b236deb12dedaf8d612c678c6990aae43d4af3b2841996a96db34c0733dd1f521608f3486f02ee511d7cc04020fef", size = 200412, upload-time = "2026-08-05T15:56:15.736Z" }
+sdist = { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/ecdsa/ecdsa-0.19.1+aikido.5.tar.gz", hash = "sha256:af6445007751213e9fa9c14e4043d3ce20dd4b0d3a01fb7a9b7df21e687f35c9", size = 200412, upload-time = "2026-11-11T18:33:50Z" }
 wheels = [
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/ecdsa/ecdsa-0.19.1+aikido.5-py2.py3-none-any.whl", hash = "sha512:25463eaa298296f5713f5207d2bb0ab874d017da49f075e4f3e829d54746b3da238a2d9bf38cd165452c6914f7b1fccc3f56cdd6747497a6bef27870a5bba6dd", size = 149183, upload-time = "2026-08-05T15:56:15.156Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/ecdsa/ecdsa-0.19.1+aikido.5-py2.py3-none-any.whl", hash = "sha256:4f9193f84f156aadf39728f3ed52fa9fd770ddffa5c1c9de85795d039509b374", size = 149183, upload-time = "2026-11-11T18:33:48Z" },
 ]
 
 [[package]]
@@ -496,30 +496,30 @@ wheels = [
 [[package]]
 name = "eventlet"
 version = "0.33.1+aikido.2"
-source = { registry = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" }
+source = { registry = "https://pypi.aikido.io/d31fc8ec94e6da07d30" }
 dependencies = [
     { name = "dnspython" },
     { name = "greenlet" },
     { name = "six" },
 ]
-sdist = { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/eventlet/eventlet-0.33.1+aikido.2.tar.gz", hash = "sha512:e3472ba53e5bf3535df82bec55445e55bdcf05c2273bb06fffaceae115e38cb5d2d14d223bb83538bf47ab608f304b93167509c1a9e34f42eaa0aa9592f61c51", size = 415680, upload-time = "2026-06-03T14:52:49.516Z" }
+sdist = { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/eventlet/eventlet-0.33.1+aikido.2.tar.gz", hash = "sha256:0abd7eee7331c10b5a8bdfb1e853916a77ffb47943730fdd345857dca1090a17", size = 415680, upload-time = "2026-11-11T18:34:01Z" }
 wheels = [
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/eventlet/eventlet-0.33.1+aikido.2-py2.py3-none-any.whl", hash = "sha512:4a94619fa5a027f8bfd2d6cd90430c4d56fd4d0b39872d868fcab49146bb66b9c7cfa957f9138d8068fd5da50ed572ab509c286b75dbef53e8da24cbd17f2490", size = 227023, upload-time = "2026-06-03T14:52:49.516Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/eventlet/eventlet-0.33.1+aikido.2-py2.py3-none-any.whl", hash = "sha256:2f5c5329b96a299c4c888f59a917930a1c84eb00bce07863353e05ea0461f0dc", size = 227023, upload-time = "2026-11-11T18:33:58Z" },
 ]
 
 [[package]]
 name = "filelock"
 version = "3.20.2+aikido.2"
-source = { registry = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" }
-sdist = { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/filelock/filelock-3.20.2+aikido.2.tar.gz", hash = "sha512:b1092930fee9b68d2ee0b67a4f37ef60ba8d560f6dfe490bfba87823540795252e670b9a5cb31fc6ac7188a35a393d3c5eab29641dca941da000532ac75998b3", size = 19640, upload-time = "2026-06-03T14:49:06.686Z" }
+source = { registry = "https://pypi.aikido.io/d31fc8ec94e6da07d30" }
+sdist = { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/filelock/filelock-3.20.2+aikido.2.tar.gz", hash = "sha256:61103845b07cf244117808f5137a16513bc3dc341c3fec8aff01eec6499a6343", size = 19640, upload-time = "2026-11-11T18:34:51Z" }
 wheels = [
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/filelock/filelock-3.20.2+aikido.2-py3-none-any.whl", hash = "sha512:a4eb424c99f366316a4314e4e44b69ac8f9d82fc6e1a35a7c53ab2dd54dc3229ac165a64c4e2f7e9ec01a417a1d8d7236c8bbb949416f03b2837a40fd8e5ea5b", size = 17617, upload-time = "2026-06-03T14:49:06.686Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/filelock/filelock-3.20.2+aikido.2-py3-none-any.whl", hash = "sha256:1747507b5362bdce531e4db347065291de8400954342c0f031ff01db03c33996", size = 17617, upload-time = "2026-11-11T18:34:50Z" },
 ]
 
 [[package]]
 name = "flask"
 version = "3.1.2+aikido.3"
-source = { registry = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" }
+source = { registry = "https://pypi.aikido.io/d31fc8ec94e6da07d30" }
 dependencies = [
     { name = "blinker" },
     { name = "click" },
@@ -528,31 +528,31 @@ dependencies = [
     { name = "markupsafe" },
     { name = "werkzeug" },
 ]
-sdist = { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/flask/flask-3.1.2+aikido.3.tar.gz", hash = "sha512:dd9bbe0475e543f4c0cfcd16141be81979190eaf0ffdbef9cce6cb509fc1078388ee214a040594da93a88d05e57ea27e8c01bd843a491e702f15e95b44ed507f", size = 727768, upload-time = "2026-06-03T14:51:42.233Z" }
+sdist = { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/flask/flask-3.1.2+aikido.3.tar.gz", hash = "sha256:7dea685c1acaab3e9881a2733ec4f78e921a5daf67b265e9d348ad6a758b7d68", size = 727768, upload-time = "2026-11-11T18:35:49Z" }
 wheels = [
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/flask/flask-3.1.2+aikido.3-py3-none-any.whl", hash = "sha512:ea020d5f9717ad715f0dd11dff64af2606ac60d89a8403eda864023a25cb1b4b8a1cdb4f27c4fd140b9c8d12b1fb95059ff19bd2c5ee71887a78b2c7c094b61c", size = 103560, upload-time = "2026-06-03T14:51:42.233Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/flask/flask-3.1.2+aikido.3-py3-none-any.whl", hash = "sha256:9b103b17fd761b2779e961292bef8b67e66b78c3fb880cc853566558343290a3", size = 103560, upload-time = "2026-11-11T18:35:44Z" },
 ]
 
 [[package]]
 name = "flask-cors"
 version = "3.0.10+aikido.2"
-source = { registry = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" }
+source = { registry = "https://pypi.aikido.io/d31fc8ec94e6da07d30" }
 dependencies = [
     { name = "flask" },
     { name = "six" },
 ]
-sdist = { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/flask-cors/flask_cors-3.0.10+aikido.2.tar.gz", hash = "sha512:055639dde9556d2ae2a7fd332fb1cf192120905b5e36d88a6705fde16e2b04307a3134f5a2355f304cbf576a57e619c0b004c0c6d88d7b7437da32a9184fe244", size = 31691, upload-time = "2026-07-20T07:17:41.945Z" }
+sdist = { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/flask-cors/flask_cors-3.0.10+aikido.2.tar.gz", hash = "sha256:19f3baad39f60ed0f4bb80686880db3a793f29fcea870cdba666ba1a10b107f8", size = 31691, upload-time = "2026-11-11T18:35:36Z" }
 wheels = [
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/flask-cors/flask_cors-3.0.10+aikido.2-py2.py3-none-any.whl", hash = "sha512:dafd06e9b5719552cf2ea4d2ab29744469c23ff00947d8626c6e256f11c2b8d23a47736b98f8a26cc27a93f5ac07132cf3e9fd2534c722ee56acb799c38ff133", size = 14939, upload-time = "2026-07-20T07:17:41.11Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/flask-cors/flask_cors-3.0.10+aikido.2-py2.py3-none-any.whl", hash = "sha256:6e6038be2a7c4f201cd4ac8ab8c616bd98f7535c9a91f6544c53c1a392f6c4f3", size = 14939, upload-time = "2026-11-11T18:35:29Z" },
 ]
 
 [[package]]
 name = "future"
 version = "1.0.0+aikido.1"
-source = { registry = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" }
-sdist = { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/future/future-1.0.0+aikido.1.tar.gz", hash = "sha512:68652149168e810b3114b0aa11e5cbd3e45e150379a4b84bed0a6c767f4306365a56d9fda93467add9f80bb01e88345e4d443159e893ac993fb11287857a10ee", size = 1228732, upload-time = "2026-08-14T12:03:03.331Z" }
+source = { registry = "https://pypi.aikido.io/d31fc8ec94e6da07d30" }
+sdist = { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/future/future-1.0.0+aikido.1.tar.gz", hash = "sha256:328bcff755177808736697b544b76b30e59bbb040a4893f3fa11e52f01dcd3ad", size = 1228732, upload-time = "2026-11-11T18:35:50Z" }
 wheels = [
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/future/future-1.0.0+aikido.1-py3-none-any.whl", hash = "sha512:64f9d24d95ae691dd1d76839a258efd865ae0ecc5400114d5e5ad0209c43a8e15505f5416a8e9b9b2a84580ae57eb723f224b19a93fc3af9dfc7a1303915730f", size = 491500, upload-time = "2026-08-14T12:03:02.72Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/future/future-1.0.0+aikido.1-py3-none-any.whl", hash = "sha256:42379b3e37b55141144aa5113f551368210073c1a00a60c9d85ad1d45994beb6", size = 491500, upload-time = "2026-11-11T18:35:45Z" },
 ]
 
 [[package]]
@@ -572,23 +572,23 @@ wheels = [
 [[package]]
 name = "h11"
 version = "0.14.0+aikido.2"
-source = { registry = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" }
-sdist = { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/h11/h11-0.14.0+aikido.2.tar.gz", hash = "sha512:15ec4c3b6c4772b5aa984ce4d4cd080b807b86219287e877bac8c9f45bff7b4c41266bad0fff86062bf37afdafe6f3115d1ef73161a0a9503201b9cf9041f1ae", size = 101239, upload-time = "2026-06-03T14:52:06.611Z" }
+source = { registry = "https://pypi.aikido.io/d31fc8ec94e6da07d30" }
+sdist = { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/h11/h11-0.14.0+aikido.2.tar.gz", hash = "sha256:d3a639bd4a465170334e594c9caa2e85ab949062872d5e0c069578f177ab91b3", size = 101239, upload-time = "2026-11-11T18:36:25Z" }
 wheels = [
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/h11/h11-0.14.0+aikido.2-py3-none-any.whl", hash = "sha512:aaca8c48d0acc128c898eea599c215ca05966c492da91f5a79c833ecbdffba5533de7c5b1e5948f8167d03c92384d03048dbddb2ec4fa515b499199fb7e64c67", size = 58844, upload-time = "2026-06-03T14:52:06.611Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/h11/h11-0.14.0+aikido.2-py3-none-any.whl", hash = "sha256:a636ea3c463cdf9f8289258cfba2a5d595eea7d4dc353ba8b012f8f86f82d0df", size = 58844, upload-time = "2026-11-11T18:36:23Z" },
 ]
 
 [[package]]
 name = "h2"
 version = "4.2.0+aikido.2"
-source = { registry = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" }
+source = { registry = "https://pypi.aikido.io/d31fc8ec94e6da07d30" }
 dependencies = [
     { name = "hpack" },
     { name = "hyperframe" },
 ]
-sdist = { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/h2/h2-4.2.0+aikido.2.tar.gz", hash = "sha512:11ba84bdec1539732e94b31baa96cc0e37f56328f67a4f99c754a25c155c5ad6b3acd5400ce45535957b789ef5fa43585703f78d6f98a94ac76e49ebb979f3f3", size = 2151446, upload-time = "2026-06-03T14:52:04.793Z" }
+sdist = { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/h2/h2-4.2.0+aikido.2.tar.gz", hash = "sha256:027bbaa39e03ccb11b510d810d629cf498eaab15099ba4c82ea075d7ddd7fd02", size = 2151446, upload-time = "2026-11-11T18:36:28Z" }
 wheels = [
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/h2/h2-4.2.0+aikido.2-py3-none-any.whl", hash = "sha512:26f0825e84ae8f270b86c16bd534ff9e619bf82e6ac9b51213f3dfa576971d4e49ff45ab038f5f09c155fe3c87973ba6cca9b0962ef099bab59bbbc9f0a00189", size = 67868, upload-time = "2026-06-03T14:52:04.793Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/h2/h2-4.2.0+aikido.2-py3-none-any.whl", hash = "sha256:e8add8f51cfee8c46f3a66645fdaf793368c102d648a3868057646d4b265e1fd", size = 67868, upload-time = "2026-11-11T18:36:25Z" },
 ]
 
 [[package]]
@@ -616,13 +616,13 @@ wheels = [
 [[package]]
 name = "httplib2"
 version = "0.31.2+aikido.2"
-source = { registry = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" }
+source = { registry = "https://pypi.aikido.io/d31fc8ec94e6da07d30" }
 dependencies = [
     { name = "pyparsing" },
 ]
-sdist = { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/httplib2/httplib2-0.31.2+aikido.2.tar.gz", hash = "sha512:ca98bdae6267b2fa2c8424af47f866d055551e94b6a097ec59e2a4d393817bb9891f987fcef481bc66013f65a8a5dfa22e364e030fecb15574195bc39af88c29", size = 253836, upload-time = "2026-08-31T14:19:58.503Z" }
+sdist = { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/httplib2/httplib2-0.31.2+aikido.2.tar.gz", hash = "sha256:c18c4ee177aee276a74a9b705e0e2c108a0409be42d925b17aa16927c6b49d91", size = 253836, upload-time = "2026-11-11T18:37:11Z" }
 wheels = [
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/httplib2/httplib2-0.31.2+aikido.2-py3-none-any.whl", hash = "sha512:e61c6d5170648fe55cd7966154a7fc46d84f675f6fdc24394e2b10d590ff62e2e209af1c277563dbc903e03189eb7496a0ab18a91d42ab49c709a5c351646773", size = 93273, upload-time = "2026-08-31T14:19:57.992Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/httplib2/httplib2-0.31.2+aikido.2-py3-none-any.whl", hash = "sha256:58202aa77b09a5b3409e29d5c71180206b57fcab8040fc4831d096a4d11914db", size = 93273, upload-time = "2026-11-11T18:37:09Z" },
 ]
 
 [[package]]
@@ -652,10 +652,10 @@ wheels = [
 [[package]]
 name = "idna"
 version = "3.14+aikido.1"
-source = { registry = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" }
-sdist = { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/idna/idna-3.14+aikido.1.tar.gz", hash = "sha512:43922d267036f07690d3901be6709757b0f03ae6e2a763cf8a904f7e5039b1d6acd61b7c155a10ccc2632a54a8b863d4586bde683166de5f74a79c11bfddb495", size = 199161, upload-time = "2026-06-18T08:11:08.073Z" }
+source = { registry = "https://pypi.aikido.io/d31fc8ec94e6da07d30" }
+sdist = { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/idna/idna-3.14+aikido.1.tar.gz", hash = "sha256:6af440189fbc3685e86440f610d4f7a4bf4f73a133692228a7a6b6fe73577ab8", size = 199161, upload-time = "2026-11-11T18:38:09Z" }
 wheels = [
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/idna/idna-3.14+aikido.1-py3-none-any.whl", hash = "sha512:8b616956f2bd69df6106a8c662c9c99047f8208437a395597a634932680453d01939e1750971f967c0f41a7b0a8be9b2aec0d6cdc7e6a11aeaf59aee0f16ee80", size = 72537, upload-time = "2026-06-18T08:11:06.883Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/idna/idna-3.14+aikido.1-py3-none-any.whl", hash = "sha256:d55700efa2af628e1a3071857b0f7f8d0dca7c928a6a2abbf06e215288c7050c", size = 72537, upload-time = "2026-11-11T18:38:07Z" },
 ]
 
 [[package]]
@@ -679,84 +679,84 @@ wheels = [
 [[package]]
 name = "jaraco-context"
 version = "5.3.0+aikido.7"
-source = { registry = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" }
+source = { registry = "https://pypi.aikido.io/d31fc8ec94e6da07d30" }
 dependencies = [
     { name = "backports-tarfile" },
 ]
-sdist = { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/jaraco-context/jaraco_context-5.3.0+aikido.7.tar.gz", hash = "sha512:77f3e45ec5607535c2aa73209b4301b931b06da77cd543e1718f0526370d191f276d32a51741cb8d2f7b3d805367966c7d7a914c73bb49d7faec4daaaaee7179", size = 13445, upload-time = "2026-09-28T10:50:13.787Z" }
+sdist = { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/jaraco-context/jaraco_context-5.3.0+aikido.7.tar.gz", hash = "sha256:b5b99796f93b9ee45086eeaeefb9648c420fc1b5047fcd9a0176da4cdebc6ee9", size = 13445, upload-time = "2026-11-11T18:37:09Z" }
 wheels = [
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/jaraco-context/jaraco_context-5.3.0+aikido.7-py3-none-any.whl", hash = "sha512:b676851ea885df239e0dd17a5d7f969e47ee99d15a62d2b584331bdb0fe0a1f5dcac0b5fb20a451e1b183a4bfd262378e54048f04426977ef0bfbb7205d172e5", size = 6741, upload-time = "2026-09-28T10:50:13.518Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/jaraco-context/jaraco_context-5.3.0+aikido.7-py3-none-any.whl", hash = "sha256:dbf259dfd011917e3a90bdce5bb0406d8ebd73fd687996875d25ae48558f9843", size = 6741, upload-time = "2026-11-11T18:37:08Z" },
 ]
 
 [[package]]
 name = "jinja2"
 version = "3.1.5+aikido.2"
-source = { registry = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" }
+source = { registry = "https://pypi.aikido.io/d31fc8ec94e6da07d30" }
 dependencies = [
     { name = "markupsafe" },
 ]
-sdist = { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/jinja2/jinja2-3.1.5+aikido.2.tar.gz", hash = "sha512:900c9decba9473bf9a87d4db5b32f572946cd358edbedf82cceb013b2e96f1710244600ee4e8f74187585b8c86d3b2b6410b064382d565f9f2e26e263f4dc2de", size = 248389, upload-time = "2026-06-03T14:51:00.888Z" }
+sdist = { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/jinja2/jinja2-3.1.5+aikido.2.tar.gz", hash = "sha256:374bc4eb528e30d33f44366d044dfc5415a07e8713cf7d4b9f07c1b5fc0dc097", size = 248389, upload-time = "2026-11-11T18:37:33Z" }
 wheels = [
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/jinja2/jinja2-3.1.5+aikido.2-py3-none-any.whl", hash = "sha512:caea46bfb83e9eed2add3e7c711544689fd6d5695fc4b59cb354a25613e06b6903db8bfd7c44f7e30e59aeb213f780418f6fe92de2ff44115ab547fc37151c8f", size = 134898, upload-time = "2026-06-03T14:51:00.888Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/jinja2/jinja2-3.1.5+aikido.2-py3-none-any.whl", hash = "sha256:ccffcdbc47ddfa0b179625709a4400bf052295b98793d9adc9507e83db91aa48", size = 134898, upload-time = "2026-11-11T18:37:31Z" },
 ]
 
 [[package]]
 name = "joserfc"
 version = "1.6.7+aikido.1"
-source = { registry = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" }
+source = { registry = "https://pypi.aikido.io/d31fc8ec94e6da07d30" }
 dependencies = [
     { name = "cryptography" },
 ]
-sdist = { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/joserfc/joserfc-1.6.7+aikido.1.tar.gz", hash = "sha512:857e23b9818bd6a130764a1b99a37110cbb1b33de4ae8d9948ac8a7fb22e0434b11c76a78cd53e1783d35cc440e62dd864389c89fc23e73496ae6011ca48127f", size = 232953, upload-time = "2026-07-07T10:42:13.982Z" }
+sdist = { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/joserfc/joserfc-1.6.7+aikido.1.tar.gz", hash = "sha256:87e3194c489d7f4f8321e38431591671f86650a4834d3e35d77ddb0122225e11", size = 232953, upload-time = "2026-11-11T18:38:59Z" }
 wheels = [
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/joserfc/joserfc-1.6.7+aikido.1-py3-none-any.whl", hash = "sha512:8e2e68644fda0ef9d07db034cdf49e2a8310d8f80f4223931e7739536d62f5b6ce845e912678ed053f576fa8a370d7ed591ffe1288ecca1730cdff17443c6b95", size = 71034, upload-time = "2026-07-07T10:42:13.599Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/joserfc/joserfc-1.6.7+aikido.1-py3-none-any.whl", hash = "sha256:21a0a167f6c728fbfc6cf3d2440d547a29702db31d093922284c9823610b86cd", size = 71034, upload-time = "2026-11-11T18:38:56Z" },
 ]
 
 [[package]]
 name = "jwcrypto"
 version = "1.4+aikido.2"
-source = { registry = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" }
+source = { registry = "https://pypi.aikido.io/d31fc8ec94e6da07d30" }
 dependencies = [
     { name = "cryptography" },
     { name = "deprecated" },
 ]
-sdist = { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/jwcrypto/jwcrypto-1.4+aikido.2.tar.gz", hash = "sha512:80de22237f03afb0e4800fd4d13d5eb7abe0f304b1dd25c3bcafa72b6ceb3e58db271279d35ea0a38eacd84a0dfdaa3fb78251e392fd5bd24aa4dd15b46198d2", size = 112590, upload-time = "2026-07-10T13:42:51.625Z" }
+sdist = { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/jwcrypto/jwcrypto-1.4+aikido.2.tar.gz", hash = "sha256:ed9a4c74078051384a0f47aa5db3942c19ff8a38cbc6f0f3e38019ff85477180", size = 112590, upload-time = "2026-11-11T18:37:30Z" }
 wheels = [
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/jwcrypto/jwcrypto-1.4+aikido.2-py3-none-any.whl", hash = "sha512:e462f348c3b8d3a8cdba197d0dbf45f18f671217d293a331d042b50f9ff07350f7795436cc78ebda14bb3480e00a829c1658605eb81c37bb6809dbbbd8cff80d", size = 90537, upload-time = "2026-07-10T13:42:50.349Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/jwcrypto/jwcrypto-1.4+aikido.2-py3-none-any.whl", hash = "sha256:88d6b30d8533dc5dbe86833e10c6c857774da7cdf2d145bc5a5abd82484fc1b3", size = 90537, upload-time = "2026-11-11T18:37:28Z" },
 ]
 
 [[package]]
 name = "lxml"
 version = "6.0.4+aikido.5"
-source = { registry = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" }
-sdist = { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/lxml/lxml-6.0.4+aikido.5.tar.gz", hash = "sha512:5c95a8bed93a996f888ef4d9604968d5360a13bce20e3f70892a68552563c0e0046d499f4ef78e23256ae49f4d1f2f25359b016a25f8b4636e773dcd2d84476b", size = 4238679, upload-time = "2026-10-09T14:58:17.153Z" }
+source = { registry = "https://pypi.aikido.io/d31fc8ec94e6da07d30" }
+sdist = { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/lxml/lxml-6.0.4+aikido.5.tar.gz", hash = "sha256:d199fa542b5eed7f0e1f86cc7f177784fdb1b606a996afa0fdd3c6c31d47df46", size = 4238679, upload-time = "2026-11-11T18:54:30Z" }
 wheels = [
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/lxml/lxml-6.0.4+aikido.5-cp311-cp311-macosx_10_9_universal2.whl", hash = "sha512:f157766b5c863fb4e4eeeb00b88dde3702daf07409e6c9c1983ab489716ed55a6df45ec793b01214af0bfdc4fd1d6d373ddbab8bc446e321483d49067d8dab55", size = 3296820, upload-time = "2026-10-09T14:58:09.741Z" },
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/lxml/lxml-6.0.4+aikido.5-cp311-cp311-manylinux_2_28_aarch64.whl", hash = "sha512:807bf50dce5889769516e898f4135e78b3e5a45aaa967fb657c373c3d35796d0ff6a6815e804fefb0d66082cf7dbb434b6206fe6af1f78ce6aadb89e9d3db439", size = 3179443, upload-time = "2026-10-09T14:58:10.021Z" },
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/lxml/lxml-6.0.4+aikido.5-cp311-cp311-manylinux_2_28_x86_64.whl", hash = "sha512:04b947500e2c30464e8cdcd954ec9bbb4475e23b23be758d131cda30449dc1c57d8fc39a1b8983969b95ad6164353d6e62cbd07bb82ea52793344bf65f481698", size = 3455273, upload-time = "2026-10-09T14:58:10.314Z" },
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/lxml/lxml-6.0.4+aikido.5-cp311-cp311-musllinux_1_2_aarch64.whl", hash = "sha512:5f77333e63611fab8b344a7823d67b0f147672dcbdd1460adb9953f39da5bbd4250ebbc2b14841712f4e1219b99895121ddc4579e4927f3eb8cc37bf29aa0857", size = 2520206, upload-time = "2026-10-09T14:58:10.602Z" },
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/lxml/lxml-6.0.4+aikido.5-cp311-cp311-musllinux_1_2_x86_64.whl", hash = "sha512:e4f5ce51de0864b596f27f240d993620b8a2d810c9f2e0c6373a41111596ff596a36e5aeb2a86a4f6b9fd6b8993974edca754400189acea998e9f4fb250de6c9", size = 2710598, upload-time = "2026-10-09T14:58:10.877Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/lxml/lxml-6.0.4+aikido.5-cp311-cp311-macosx_10_9_universal2.whl", hash = "sha256:75db86afbf2cea8802b52f691846a102c7a1dd47329f15d431fb4c8230b030be", size = 3296820, upload-time = "2026-11-11T18:52:56Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/lxml/lxml-6.0.4+aikido.5-cp311-cp311-manylinux_2_28_aarch64.whl", hash = "sha256:5184d1f7974ad6b077d8ae95c1a13d9fca83ecfe2631127ff06a15603e5f3f24", size = 3179443, upload-time = "2026-11-11T18:52:59Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/lxml/lxml-6.0.4+aikido.5-cp311-cp311-manylinux_2_28_x86_64.whl", hash = "sha256:2a884ab6101c6e25cbf5a5d9f44c59d53a615026a69f3e2c6defec966909ea1a", size = 3455273, upload-time = "2026-11-11T18:53:02Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/lxml/lxml-6.0.4+aikido.5-cp311-cp311-musllinux_1_2_aarch64.whl", hash = "sha256:b19ffccc66c48f26f8a661f48705b3093b98cdd6084697d0972e21d5aa126bf3", size = 2520206, upload-time = "2026-11-11T18:53:05Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/lxml/lxml-6.0.4+aikido.5-cp311-cp311-musllinux_1_2_x86_64.whl", hash = "sha256:fe5117a1ffe0c96cc355f4a67b09e73c9b6919ee99ba6856232c62adc820177d", size = 2710598, upload-time = "2026-11-11T18:53:08Z" },
 ]
 
 [[package]]
 name = "markdown"
-version = "3.4.4+aikido.1"
-source = { registry = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" }
-sdist = { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/markdown/Markdown-3.4.4+aikido.1.tar.gz", hash = "sha512:ae08ad74ef4e5b8c1208a80157a9127ad01993fe4d07e168049123933b350a3bd54242e61e5f675797454a7a250a81b23f40b83cc83f761b74852a41744af0e5", size = 338753, upload-time = "2026-06-16T08:12:49.755Z" }
+version = "3.4.4+aikido.2"
+source = { registry = "https://pypi.aikido.io/d31fc8ec94e6da07d30" }
+sdist = { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/markdown/Markdown-3.4.4+aikido.2.tar.gz", hash = "sha256:8803d953c4ab45afe69eb3d4e06387e2e0bde4ba64f2d05b99c812b61d52dc01", size = 338284, upload-time = "2026-11-12T16:43:18Z" }
 wheels = [
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/markdown/Markdown-3.4.4+aikido.1-py3-none-any.whl", hash = "sha512:2c3840ee555dc9bd7d1ba7e32d7e918f232912b4340647fa43ec85646c69134556d4d0047ee8f967ec66f8658f9d389c12080e80c83ef9f6c33192a15a78681e", size = 94451, upload-time = "2026-06-16T08:12:49.162Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/markdown/Markdown-3.4.4+aikido.2-py3-none-any.whl", hash = "sha256:e150d763cd7ab1a4f758e6253c457f442865388d9d29517aa4eb817908046bda", size = 94570, upload-time = "2026-11-12T16:43:18Z" },
 ]
 
 [[package]]
 name = "markdown-it-py"
 version = "2.1.0+aikido.5"
-source = { registry = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" }
+source = { registry = "https://pypi.aikido.io/d31fc8ec94e6da07d30" }
 dependencies = [
     { name = "mdurl" },
 ]
-sdist = { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/markdown-it-py/markdown_it_py-2.1.0+aikido.5.tar.gz", hash = "sha512:1fdb9702ffe1a71bf79e80a86bc93770b21027dba9c0ec48884a3a03a1875f1fd857236c5e9823cc1347c39bb1cde10e7aef635e7a30b90b554a3175394f2b24", size = 58636, upload-time = "2026-06-03T14:54:13.199Z" }
+sdist = { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/markdown-it-py/markdown_it_py-2.1.0+aikido.5.tar.gz", hash = "sha256:eb11e82d3536bb0e807775f705c498f32cf3ca879ab1ad5d1be3e64280fc973c", size = 58636, upload-time = "2026-11-11T18:39:51Z" }
 wheels = [
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/markdown-it-py/markdown_it_py-2.1.0+aikido.5-py3-none-any.whl", hash = "sha512:afa34b3993db187f3a60be3888454f8e8d58595c22b50cf36679488a69fc4a26ae12df234fc2cef50335083a28a9dba2950bd29bd754de8db48e64ae4a9569eb", size = 84707, upload-time = "2026-06-03T14:54:13.199Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/markdown-it-py/markdown_it_py-2.1.0+aikido.5-py3-none-any.whl", hash = "sha256:03dc3bbeb7fb182d18a5ba1e1a78b5976f0c557b3500dfb8e780519b6e7c0ca1", size = 84707, upload-time = "2026-11-11T18:39:49Z" },
 ]
 
 [[package]]
@@ -785,13 +785,13 @@ wheels = [
 [[package]]
 name = "marshmallow"
 version = "3.21.3+aikido.1"
-source = { registry = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" }
+source = { registry = "https://pypi.aikido.io/d31fc8ec94e6da07d30" }
 dependencies = [
     { name = "packaging" },
 ]
-sdist = { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/marshmallow/marshmallow-3.21.3+aikido.1.tar.gz", hash = "sha512:b126befde9feaf1f350ada09a3f94eb97eff8aa04fd5e28706b7a138612fb8f35470366e44621405671567785284b7841428de22e7f3d0ed0a682ecd425d2442", size = 175310, upload-time = "2026-07-01T08:25:12.659Z" }
+sdist = { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/marshmallow/marshmallow-3.21.3+aikido.1.tar.gz", hash = "sha256:d28356c269144a41c7b410e67697070d7708985ae209c83e5ea0f31a4de6e9ad", size = 175310, upload-time = "2026-11-11T18:39:56Z" }
 wheels = [
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/marshmallow/marshmallow-3.21.3+aikido.1-py3-none-any.whl", hash = "sha512:6960b706dfa2e9b615815052981927993a2109c6add53e0c8b9800a9e8b34fe0ff36a6ee41c6b855533a10e027426737458f1aa56585467830ec55e668b5e1b8", size = 49386, upload-time = "2026-07-01T08:25:12.029Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/marshmallow/marshmallow-3.21.3+aikido.1-py3-none-any.whl", hash = "sha256:acd37da94a4e5d6e0b578f472b24a13eea9546885be4a94672ebc8dadb3d6537", size = 49386, upload-time = "2026-11-11T18:39:54Z" },
 ]
 
 [[package]]
@@ -806,16 +806,16 @@ wheels = [
 [[package]]
 name = "msgpack"
 version = "1.2.0+aikido.2"
-source = { registry = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" }
-sdist = { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/msgpack/msgpack-1.2.0+aikido.2.tar.gz", hash = "sha512:040bf5cc824d0dcc735c874e4ec878d8de934a3c03e58c2855c122818dd8076cd73c892bc84e4d86ed59964e91a451c3753971f4a67de0f8e398d70672d083a3", size = 183401, upload-time = "2026-09-25T06:19:49.704Z" }
+source = { registry = "https://pypi.aikido.io/d31fc8ec94e6da07d30" }
+sdist = { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/msgpack/msgpack-1.2.0+aikido.2.tar.gz", hash = "sha256:892a2232e757921f62215eaff279ac629848b07344e7b7338e7d5ebdd12d10ab", size = 183401, upload-time = "2026-11-11T18:42:14Z" }
 
 [[package]]
 name = "multipart"
 version = "1.2.1+aikido.2"
-source = { registry = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" }
-sdist = { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/multipart/multipart-1.2.1+aikido.2.tar.gz", hash = "sha512:daadab14406b5dc541b0226e49ab071b1b677e4588dfe5a605e87b640f4fb52bec58eeb3082408e0b459868f55d70d886f81d9d777dc9b9482ca384f56d03a1d", size = 36568, upload-time = "2026-06-03T14:55:27.653Z" }
+source = { registry = "https://pypi.aikido.io/d31fc8ec94e6da07d30" }
+sdist = { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/multipart/multipart-1.2.1+aikido.2.tar.gz", hash = "sha256:067ac91c12eeb50fda0930fe242567dc2b02cf3d249489a164b35d9bef3e8ab1", size = 36568, upload-time = "2026-11-11T18:41:04Z" }
 wheels = [
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/multipart/multipart-1.2.1+aikido.2-py3-none-any.whl", hash = "sha512:3cf838128617f9874e96c1be7a22a7fa5564ad3d56d9186be1f6a5542c676b5eab12914ef72d356b2bcd3e67162b95138d374b6c106f17d53f7c71b1cbd39a9b", size = 13850, upload-time = "2026-06-03T14:55:27.653Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/multipart/multipart-1.2.1+aikido.2-py3-none-any.whl", hash = "sha256:28220b5c71013428201e3c0cf8a16777ddd5cbdea723b0ab9221052d11166d24", size = 13850, upload-time = "2026-11-11T18:41:02Z" },
 ]
 
 [[package]]
@@ -830,17 +830,17 @@ wheels = [
 [[package]]
 name = "numexpr"
 version = "2.8.4+aikido.4"
-source = { registry = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" }
+source = { registry = "https://pypi.aikido.io/d31fc8ec94e6da07d30" }
 dependencies = [
     { name = "numpy" },
 ]
-sdist = { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/numexpr/numexpr-2.8.4+aikido.4.tar.gz", hash = "sha512:f50bdccd86e07087405419218c5ef31a9d6547e2831fffcec4513a39889665fe2f2528c9e58dbad78f31c88419d2db94b5483f50e20caf2c297bc42b220fe308", size = 111415, upload-time = "2026-10-12T05:58:11.418Z" }
+sdist = { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/numexpr/numexpr-2.8.4+aikido.4.tar.gz", hash = "sha256:ef7fca7796531bd01b9ed3bc86b8dbac191bd7c37b5c9a9e77f1796ee19ba651", size = 111415, upload-time = "2026-11-11T18:42:21Z" }
 wheels = [
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/numexpr/numexpr-2.8.4+aikido.4-cp311-cp311-macosx_10_9_universal2.whl", hash = "sha512:3bd0380299c0f59734aa4e27dd29d49c3c623bce93309eacacd291ffdf7f1f2463da24dc95534ca8b89753291c35a6d3a7d9bd1938e947da4575c40e971ed273", size = 144747, upload-time = "2026-10-12T05:58:08.585Z" },
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/numexpr/numexpr-2.8.4+aikido.4-cp311-cp311-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl", hash = "sha512:e09b78ffbeabf051b13a16dcd5f6f21cc662b3fc9973ebd5efe70616ab71a81e6e5427b78368cd1fe69d282c62f5d897b04fd54e5d08eaf3da949e30a292c75a", size = 378593, upload-time = "2026-10-12T05:58:08.778Z" },
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/numexpr/numexpr-2.8.4+aikido.4-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl", hash = "sha512:5bc1f0afe9b0460abd971c5d5328170ee44cbc7b01f97032922a114b4afa46b4f4f4a1d42ae4cab692d87909fa87278f29d166a3ac3525dbe4143ba3847cd449", size = 348941, upload-time = "2026-10-12T05:58:09.118Z" },
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/numexpr/numexpr-2.8.4+aikido.4-cp311-cp311-musllinux_1_2_aarch64.whl", hash = "sha512:5a9a0651d6c7a18cd4c732079bd1f8f34b493d41d4e5d24b4e76befab53291b086a0fa437bd09557a58af58ae80a37288dad4b6f4546e84882618791429d4fab", size = 1359318, upload-time = "2026-10-12T05:58:09.374Z" },
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/numexpr/numexpr-2.8.4+aikido.4-cp311-cp311-musllinux_1_2_x86_64.whl", hash = "sha512:5a5ebbe809cf75b481d913c632955962c66279432ce74a8e417935156eb4f5cabf38104d0103eaec93eaacc661c61f66daceccfd8b8001d818ef9768bf5bde10", size = 1386097, upload-time = "2026-10-12T05:58:09.707Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/numexpr/numexpr-2.8.4+aikido.4-cp311-cp311-macosx_10_9_universal2.whl", hash = "sha256:361b7f61e752b8ebf4d26e3cf3e33a9b824dd40a2f48078ad3bad1ecdc2bc393", size = 144747, upload-time = "2026-11-11T18:41:55Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/numexpr/numexpr-2.8.4+aikido.4-cp311-cp311-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:598a94a23a91cfe58721434fa730315463cb5a2b0aa75e8cefb61fd424b424e1", size = 378593, upload-time = "2026-11-11T18:41:57Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/numexpr/numexpr-2.8.4+aikido.4-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:8e785cabfcf60c6d7956f2e8a07f30b0ae797e07180f1e7fa9417f9c6e1975d7", size = 348941, upload-time = "2026-11-11T18:42:00Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/numexpr/numexpr-2.8.4+aikido.4-cp311-cp311-musllinux_1_2_aarch64.whl", hash = "sha256:ab425b7c2b6fb8f9a79ae3eb3f8d2edb0cdada4a27f14c1bc01549f51585a3a1", size = 1359318, upload-time = "2026-11-11T18:42:03Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/numexpr/numexpr-2.8.4+aikido.4-cp311-cp311-musllinux_1_2_x86_64.whl", hash = "sha256:82d0704a50b808e8a9d55a037a99d04bb661f72a23beca629c91c30cb745977e", size = 1386097, upload-time = "2026-11-11T18:42:06Z" },
 ]
 
 [[package]]
@@ -884,28 +884,28 @@ wheels = [
 [[package]]
 name = "opentelemetry-instrumentation"
 version = "0.36b0+aikido.1"
-source = { registry = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" }
+source = { registry = "https://pypi.aikido.io/d31fc8ec94e6da07d30" }
 dependencies = [
     { name = "opentelemetry-api" },
     { name = "setuptools" },
     { name = "wrapt" },
 ]
-sdist = { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/opentelemetry-instrumentation/opentelemetry_instrumentation-0.36b0+aikido.1.tar.gz", hash = "sha512:8f5398c25c1e324eb8621a97500889d565d7e4aba1e3dd5b90a97b2353a8b482069599ea566c81f415d47f2898518911ac85563b08c0821a49751475de921238", size = 19865, upload-time = "2026-06-17T12:25:32.404Z" }
+sdist = { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/opentelemetry-instrumentation/opentelemetry_instrumentation-0.36b0+aikido.1.tar.gz", hash = "sha256:fca88156101a56bce5fe521e4e802a12fb8d04c5ffe18b1a348f50c0692760f5", size = 19865, upload-time = "2026-11-11T18:41:39Z" }
 wheels = [
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/opentelemetry-instrumentation/opentelemetry_instrumentation-0.36b0+aikido.1-py3-none-any.whl", hash = "sha512:9889d649d6b7fb1418a06909edd0a3b36d6923fb50cb3a21262dee45f0f5e9551412f256cbd04845e16ffa4ab4ece8822e1479c63fa18c5b1f51173fa498705e", size = 24819, upload-time = "2026-06-17T12:25:31.642Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/opentelemetry-instrumentation/opentelemetry_instrumentation-0.36b0+aikido.1-py3-none-any.whl", hash = "sha256:614ee548e4b919d80e6389c6b81ed233e502c021cc13e0213f1b5d248b43190d", size = 24819, upload-time = "2026-11-11T18:41:37Z" },
 ]
 
 [[package]]
 name = "orjson"
 version = "3.11.5+aikido.4"
-source = { registry = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" }
-sdist = { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/orjson/orjson-3.11.5+aikido.4.tar.gz", hash = "sha512:58969e206537b748c7433bf91dd963a7a28753312564adcab0f1f1366c9aa77f91082d99e03e162cbe4b9de166699f9ceedc7d102c253d3dd7bde0ff7f52c7e1", size = 5968425, upload-time = "2026-10-12T10:06:21.228Z" }
+source = { registry = "https://pypi.aikido.io/d31fc8ec94e6da07d30" }
+sdist = { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/orjson/orjson-3.11.5+aikido.4.tar.gz", hash = "sha256:383e990ff75da0697d3dc54522a4525e950b97cd699169a8b1afcc7ce15b5124", size = 5968425, upload-time = "2026-11-11T18:49:45Z" }
 wheels = [
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/orjson/orjson-3.11.5+aikido.4-cp311-cp311-macosx_11_0_arm64.whl", hash = "sha512:f62649e3be13cdb64a0b705b004357b6b54d325749e22882eeee8200376d3ae03c842b5f9b09cb824a25cc23d69b17e80851ef047e5965b8fa9ee0a45eea6dee", size = 280019, upload-time = "2026-10-12T10:06:14.788Z" },
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/orjson/orjson-3.11.5+aikido.4-cp311-cp311-manylinux_2_28_aarch64.whl", hash = "sha512:ce681c24115b9f2e21b26b78cc15fea69286463fab9e5b91566fbf86597944323ad921518cf569b34aaf7c39fadf0636d31cb108ed3b0150b7684788a1b1dde3", size = 299501, upload-time = "2026-10-12T10:06:15.135Z" },
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/orjson/orjson-3.11.5+aikido.4-cp311-cp311-manylinux_2_28_x86_64.whl", hash = "sha512:c7a7a2ae9196023eb581535d165e13bc410be92e8c317eb07e8e78b472cf7b42b55f67b82f488f491136fe1da326b050285e1c7ebd3081c325f95932c73510b3", size = 300401, upload-time = "2026-10-12T10:06:15.39Z" },
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/orjson/orjson-3.11.5+aikido.4-cp311-cp311-musllinux_1_2_aarch64.whl", hash = "sha512:11ca58f3c52d7283627eaa2ed9793d64369ee386fa90fd92586d13c7d4e84f5e1b22ab344df21a4825c63461e89b443655b09c1f3e5941a02782543d133f9def", size = 382804, upload-time = "2026-10-12T10:06:15.722Z" },
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/orjson/orjson-3.11.5+aikido.4-cp311-cp311-musllinux_1_2_x86_64.whl", hash = "sha512:fdc33b36da9517023b8abf3a5b98a49e3bcf3adabc6e6025cc9a60c3ae05cc45b733763e14ff29a80638287706a27e33be7db639fb8a43f08906b35fe34e22b2", size = 397850, upload-time = "2026-10-12T10:06:16.054Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/orjson/orjson-3.11.5+aikido.4-cp311-cp311-macosx_11_0_arm64.whl", hash = "sha256:92309e86624a3aee83272cf1c07d9ccbda6dae485a5b0476dd69744df5f8c135", size = 280019, upload-time = "2026-11-11T18:48:38Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/orjson/orjson-3.11.5+aikido.4-cp311-cp311-manylinux_2_28_aarch64.whl", hash = "sha256:778398217a48a07a097a73bb94af5b129e479756c9d5ad00dd0d8636593398b0", size = 299501, upload-time = "2026-11-11T18:48:41Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/orjson/orjson-3.11.5+aikido.4-cp311-cp311-manylinux_2_28_x86_64.whl", hash = "sha256:cb2e2590dd295705b0e5730ee705465493bea5d4d7ebddcdd0c1af0fe25fa7e9", size = 300401, upload-time = "2026-11-11T18:48:43Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/orjson/orjson-3.11.5+aikido.4-cp311-cp311-musllinux_1_2_aarch64.whl", hash = "sha256:96df78d7dd54ca144abdebc28a026c175eae3eafa88eb9ae0b679de150d5ea42", size = 382804, upload-time = "2026-11-11T18:48:46Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/orjson/orjson-3.11.5+aikido.4-cp311-cp311-musllinux_1_2_x86_64.whl", hash = "sha256:0b0f53ef547bc0c8f6814fe0eda89e3d46cf72694ac927a0300718228ace951c", size = 397850, upload-time = "2026-11-11T18:48:49Z" },
 ]
 
 [[package]]
@@ -920,15 +920,15 @@ wheels = [
 [[package]]
 name = "paramiko"
 version = "2.8.1+aikido.1"
-source = { registry = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" }
+source = { registry = "https://pypi.aikido.io/d31fc8ec94e6da07d30" }
 dependencies = [
     { name = "bcrypt" },
     { name = "cryptography" },
     { name = "pynacl" },
 ]
-sdist = { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/paramiko/paramiko-2.8.1+aikido.1.tar.gz", hash = "sha512:a41dd797cd18ae47dba8343de2321330a40575371d424fbd162d5a79027308da25613a1674f76ab58fcbf95b97dd135f7b66a2b5a957233ea6f0a437d174d015", size = 1060948, upload-time = "2026-07-10T08:41:46.245Z" }
+sdist = { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/paramiko/paramiko-2.8.1+aikido.1.tar.gz", hash = "sha256:565fb55a60d508c2af2e349d60ae3f0ae4e879274608c2d02c62be55a3705837", size = 1060948, upload-time = "2026-11-11T18:41:46Z" }
 wheels = [
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/paramiko/paramiko-2.8.1+aikido.1-py2.py3-none-any.whl", hash = "sha512:d4c298d4e31767860f018a9a0505f47009b592a550e4eda95b6104c9b96fbfc6bf165cbf43d8d7b5d3ea1ef49af87f6504ce161a1b3ce7c721d46cce5b325e14", size = 207900, upload-time = "2026-07-10T08:41:45.725Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/paramiko/paramiko-2.8.1+aikido.1-py2.py3-none-any.whl", hash = "sha256:758cafd2524bbf08a5a5eeba313a1c1c2acc5f88970655d2a325c6d54f8284ce", size = 207900, upload-time = "2026-11-11T18:41:43Z" },
 ]
 
 [[package]]
@@ -943,36 +943,36 @@ wheels = [
 [[package]]
 name = "pdfminer-six"
 version = "20240706+aikido.2"
-source = { registry = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" }
+source = { registry = "https://pypi.aikido.io/d31fc8ec94e6da07d30" }
 dependencies = [
     { name = "charset-normalizer" },
     { name = "cryptography" },
 ]
-sdist = { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/pdfminer-six/pdfminer_six-20240706+aikido.2.tar.gz", hash = "sha512:9622dbf115da7fe742c6886b0ca9bf2887e2024fc78c66fbdb1e45bf641b77b049b6b1529b815ff9c53e94085cb25d52a4869af9eb6c4e7352e52a111d0d225d", size = 7363633, upload-time = "2026-06-03T18:36:21.054Z" }
+sdist = { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/pdfminer-six/pdfminer_six-20240706+aikido.2.tar.gz", hash = "sha256:2ac46919e238b619b4c7d3b455e1243d95186dc2768c005a121bcf6a05094b22", size = 7363633, upload-time = "2026-11-11T18:41:53Z" }
 wheels = [
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/pdfminer-six/pdfminer_six-20240706+aikido.2-py3-none-any.whl", hash = "sha512:c08ad2ee8697b78cd85c71bea474e22b4c0b65b71ae7eb0f7d2a18db9d3f164754596c27cb54c888501220dd49dcbeec5e1f90e1f0843f78b09df2a9ec9beeec", size = 5615748, upload-time = "2026-06-03T18:36:21.054Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/pdfminer-six/pdfminer_six-20240706+aikido.2-py3-none-any.whl", hash = "sha256:6b5e043e07a724828fc32f7d2ba6087880884d882ceae54ad6fbcbe7623bee52", size = 5615748, upload-time = "2026-11-11T18:41:49Z" },
 ]
 
 [[package]]
 name = "pillow"
 version = "12.2.0+aikido.7"
-source = { registry = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" }
-sdist = { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/pillow/pillow-12.2.0+aikido.7.tar.gz", hash = "sha512:91b69278f7dc486c70fb93c40049cbaa0b43fdaff2c05ce955e4fe09883e229935f330725413e8e74f97aa07c0b58c8ab383efb38555fb389b34f192c89c9ee3", size = 46988995, upload-time = "2026-10-12T14:55:48.186Z" }
+source = { registry = "https://pypi.aikido.io/d31fc8ec94e6da07d30" }
+sdist = { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/pillow/pillow-12.2.0+aikido.7.tar.gz", hash = "sha256:b609d4dc208ef4d70806d2fcb6624b4b236350708df778544352f68f639c2ceb", size = 46988995, upload-time = "2026-11-11T20:00:59Z" }
 wheels = [
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/pillow/pillow-12.2.0+aikido.7-cp311-cp311-macosx_10_13_x86_64.macosx_26_0_arm64.whl", hash = "sha512:d518516ad997de0d49266566c9b405eb5c873ff5ebacda031a58138f56f2ceb3d2f873776db1db68ebd3506a9538f992c38a8eb9dd06c3ff3b163b23ddfa6161", size = 2586398, upload-time = "2026-10-12T14:55:39.517Z" },
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/pillow/pillow-12.2.0+aikido.7-cp311-cp311-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl", hash = "sha512:3c84e56405dbb17f1c07916018a1292a1541b8ae65c2346714f55f0547e4b5bc4c6256000183e81c52aa4fe9054d6068cbb8ba0564ec97c64aea53d6d3ac5914", size = 2145660, upload-time = "2026-10-12T14:55:39.761Z" },
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/pillow/pillow-12.2.0+aikido.7-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl", hash = "sha512:22b5385cd5ca01fb663e856e8d4107e3b00edf46934998482a2b925aceef8734b6f08c4241449a312f9d3bef636e350df6f61aeda69e355f344755dfebb8a2d6", size = 2231226, upload-time = "2026-10-12T14:55:40.003Z" },
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/pillow/pillow-12.2.0+aikido.7-cp311-cp311-musllinux_1_2_aarch64.whl", hash = "sha512:b632b35465d06f61936c521986f61867909d4688dfb8431e0b7299abc2708e27081b056db38ac12c1871f8218ef2440d94a81a3d6c8415854c71413456849533", size = 2643578, upload-time = "2026-10-12T14:55:40.322Z" },
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/pillow/pillow-12.2.0+aikido.7-cp311-cp311-musllinux_1_2_x86_64.whl", hash = "sha512:746df9d3506625b8e4d17572ac05447c6002382c871c95ba1037f87f1da2280dcfc5eb3bbc235e4d7ee1492928694e27bec60c2ce3bbf77fdf61f220e79d78f5", size = 2653883, upload-time = "2026-10-12T14:55:40.641Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/pillow/pillow-12.2.0+aikido.7-cp311-cp311-macosx_10_13_x86_64.macosx_26_0_arm64.whl", hash = "sha256:611a01aca62d05a242f8596bf9d36f328cd06658e58de202c9d4bd2507ee1ce1", size = 2586398, upload-time = "2026-11-11T19:59:52Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/pillow/pillow-12.2.0+aikido.7-cp311-cp311-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:3a8a02e7092584b1f898466f9779cfe0bef8397835e89ced9b9ef480b84860c8", size = 2145660, upload-time = "2026-11-11T19:59:55Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/pillow/pillow-12.2.0+aikido.7-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:48c64091ddb73b084a7ba8f0a81cf7c29344099c4608e68780b022b363aa3ee4", size = 2231226, upload-time = "2026-11-11T19:59:58Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/pillow/pillow-12.2.0+aikido.7-cp311-cp311-musllinux_1_2_aarch64.whl", hash = "sha256:f21618a7c16c31ad02f5a74923bb6494339f38c4b5adb71fdc7dd4498c0ba104", size = 2643578, upload-time = "2026-11-11T20:00:01Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/pillow/pillow-12.2.0+aikido.7-cp311-cp311-musllinux_1_2_x86_64.whl", hash = "sha256:827d6522248ae94c089288f32db09499eff71793e5bd45a4eec57ce738c9e8bb", size = 2653883, upload-time = "2026-11-11T20:00:04Z" },
 ]
 
 [[package]]
 name = "pip"
 version = "26.1.1+aikido.1"
-source = { registry = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" }
-sdist = { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/pip/pip-26.1.1+aikido.1.tar.gz", hash = "sha512:4e22d724b3dcd4a46eb8069a4bbffe4fe82fe1c79f3ea8dae78834f3e07ee5e2e06ec58f7f29b22c98976fafcdb6fc4e62afe9ea4d25872e25990b6d3c9929f3", size = 1866820, upload-time = "2026-08-14T12:12:23.979Z" }
+source = { registry = "https://pypi.aikido.io/d31fc8ec94e6da07d30" }
+sdist = { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/pip/pip-26.1.1+aikido.1.tar.gz", hash = "sha256:e95f9113a8805a5996d359bcedd7e9b0804995c7ad6fe83963ad8bade0718402", size = 1866820, upload-time = "2026-11-11T18:47:16Z" }
 wheels = [
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/pip/pip-26.1.1+aikido.1-py3-none-any.whl", hash = "sha512:b1c2ea9234cc44b78e2ba375a4c1116df0ea8731dc16aefe028c460350cd6f9db7fa2e69de53c8e6719128867cbe9aec752108cc9efebd8e1c4c824eea5ef9b8", size = 1813486, upload-time = "2026-08-14T12:12:23.306Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/pip/pip-26.1.1+aikido.1-py3-none-any.whl", hash = "sha256:3c76869514b769b7acd7e13ed62ac92f6632b99ff45e773bec81e730fd4114d5", size = 1813486, upload-time = "2026-11-11T18:47:13Z" },
 ]
 
 [[package]]
@@ -996,21 +996,21 @@ wheels = [
 [[package]]
 name = "protobuf"
 version = "6.31.1+aikido.5"
-source = { registry = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" }
-sdist = { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/protobuf/protobuf-6.31.1+aikido.5.tar.gz", hash = "sha512:1725dcbeecf3f91fc64180823c3f7e669ed52bd9629bea6c5a364445f6efadab720d0fe4949f40846f9ec4cce07718310ab59e3ca90aa8c2b49fd0e3c5f68d7b", size = 449253, upload-time = "2026-08-06T07:56:57.767Z" }
+source = { registry = "https://pypi.aikido.io/d31fc8ec94e6da07d30" }
+sdist = { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/protobuf/protobuf-6.31.1+aikido.5.tar.gz", hash = "sha256:2f4730a447f032cb27d106c6641d594178af89c147faa5ba4b5bf0c4364f2a1b", size = 449253, upload-time = "2026-11-11T18:52:37Z" }
 wheels = [
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/protobuf/protobuf-6.31.1+aikido.5-cp39-abi3-macosx_10_9_universal2.whl", hash = "sha512:b1730914733dea739a80f6448e2b7d5e779c040a32a90820804bc857a4972a9e1b217d61c2c9a8e4610fc2771e9c15b8c2af5dd673ce9f3e99879bcc7a58fea4", size = 454688, upload-time = "2026-08-06T07:56:56.618Z" },
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/protobuf/protobuf-6.31.1+aikido.5-cp39-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha512:e5de46b216928364b2d207e266492a27c123a0adac206d5f5b8e190c2fee447dd8852224b24f9c4e081429e6b3ab1554bb4927f489bf43d50e0af39a3ca872f0", size = 1239947, upload-time = "2026-08-06T07:56:57.162Z" },
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/protobuf/protobuf-6.31.1+aikido.5-cp39-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha512:ccfca7bc3e6bd9e67dde77b1b044a0f8d4e87453c46caf99b29499862e5699e2573ecfa895a2a07e94db4f2f6c72f5531f896a7ac8ffcd5dc483b86c7976698b", size = 1234364, upload-time = "2026-08-06T07:56:57.48Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/protobuf/protobuf-6.31.1+aikido.5-cp39-abi3-macosx_10_9_universal2.whl", hash = "sha256:2ad5ca621010c450a0d36c7e6627944ecb19e7e8d4cd17b36b4477891e2f55d3", size = 454688, upload-time = "2026-11-11T18:52:29Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/protobuf/protobuf-6.31.1+aikido.5-cp39-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha256:98f14c8683c66f5a7575a167fe3c5b4b611122c624ca3f41d2b2dbbb22dacf12", size = 1239947, upload-time = "2026-11-11T18:52:32Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/protobuf/protobuf-6.31.1+aikido.5-cp39-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:3ae5055f242bea1988fe3bce10955ac276c534a16f61e6f0ee25d013ef545a77", size = 1234364, upload-time = "2026-11-11T18:52:35Z" },
 ]
 
 [[package]]
 name = "pyasn1"
 version = "0.6.3+aikido.3"
-source = { registry = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" }
-sdist = { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/pyasn1/pyasn1-0.6.3+aikido.3.tar.gz", hash = "sha512:c297a17028e1ca3eb2efe5fa4610753954f9776d0c6c53b3f9b6296174ca983001789763e2b82a7ae0f62f2d6fe5c856a3afa0808d91cefa5a7aa71335c67fb2", size = 171891, upload-time = "2026-08-31T11:24:01.147Z" }
+source = { registry = "https://pypi.aikido.io/d31fc8ec94e6da07d30" }
+sdist = { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/pyasn1/pyasn1-0.6.3+aikido.3.tar.gz", hash = "sha256:fe52e4c1359d3e1187de495a5737082726f9af3e0c0f0cc09283f5b6ed045894", size = 171891, upload-time = "2026-11-11T18:51:21Z" }
 wheels = [
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/pyasn1/pyasn1-0.6.3+aikido.3-py3-none-any.whl", hash = "sha512:237bb4850fae1312b1612e3ffc521c7bdf6b427c83c5011e0f85bb8bb2d9e2aa65ad2de32a23e001b1dc61556f116302491e9f541ec4eafb1428746cc2e13db9", size = 84535, upload-time = "2026-08-31T11:24:00.513Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/pyasn1/pyasn1-0.6.3+aikido.3-py3-none-any.whl", hash = "sha256:3c224883c28bfea499c2fc31b0b32b8f88f3845f76a37f9350ef479365592809", size = 84535, upload-time = "2026-11-11T18:51:18Z" },
 ]
 
 [[package]]
@@ -1078,49 +1078,49 @@ wheels = [
 [[package]]
 name = "pydantic-settings"
 version = "2.14.0+aikido.1"
-source = { registry = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" }
+source = { registry = "https://pypi.aikido.io/d31fc8ec94e6da07d30" }
 dependencies = [
     { name = "pydantic" },
     { name = "python-dotenv" },
     { name = "typing-inspection" },
 ]
-sdist = { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/pydantic-settings/pydantic_settings-2.14.0+aikido.1.tar.gz", hash = "sha512:438332d65a3d74aed98da7bb4ece43b3f59cb232a2ac9ec61811ffe2c191d64801698160fa062f22024684215116c28835717b36ad2608ad9697d5c8d053a382", size = 240801, upload-time = "2026-08-03T10:02:13.463Z" }
+sdist = { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/pydantic-settings/pydantic_settings-2.14.0+aikido.1.tar.gz", hash = "sha256:4640cd809c9dfe1695e63543c76c984c2477a8120876c8e1c223874b21de0cb3", size = 240801, upload-time = "2026-11-11T18:52:45Z" }
 wheels = [
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/pydantic-settings/pydantic_settings-2.14.0+aikido.1-py3-none-any.whl", hash = "sha512:2bf58afef3716373c37abf1a468a1eef96ccd38cd551d810aedd5dedadcdba031a63bbf1b424b175f4982224c67a5b488a95a79c290f95081f3f8a3c4279e53c", size = 61776, upload-time = "2026-08-03T10:02:13.064Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/pydantic-settings/pydantic_settings-2.14.0+aikido.1-py3-none-any.whl", hash = "sha256:2432dc287494b3899c9c87681f1aaec4f18014f28f95f2d93de77034d2b3bc92", size = 61776, upload-time = "2026-11-11T18:52:43Z" },
 ]
 
 [[package]]
 name = "pygments"
 version = "2.12.0+aikido.3"
-source = { registry = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" }
-sdist = { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/pygments/pygments-2.12.0+aikido.3.tar.gz", hash = "sha512:99d8f82cb5477ee2cfe6a4df3f2fc75707cbe884b5c6abd5e62ac89782708a6e834d5450e9d42ee592ffc0828bc83cf0037eb94c6d09f9db5e7fa1d49a8dc134", size = 4289905, upload-time = "2026-06-03T19:02:27.902Z" }
+source = { registry = "https://pypi.aikido.io/d31fc8ec94e6da07d30" }
+sdist = { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/pygments/pygments-2.12.0+aikido.3.tar.gz", hash = "sha256:23b063cf1d710a9a13098ec3c7193d781e3ed4341423e1c5cf4aee15e07843d5", size = 4289905, upload-time = "2026-11-11T18:52:55Z" }
 wheels = [
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/pygments/pygments-2.12.0+aikido.3-py3-none-any.whl", hash = "sha512:ad1f44d3d169ed703068d785f902a498007feab2f2ff546967c4245b98d2ad932dc3a40c86875987bba325fd2066cc96248dfce9b23be9e96ee25ff2c362b783", size = 1093516, upload-time = "2026-06-03T19:02:27.902Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/pygments/pygments-2.12.0+aikido.3-py3-none-any.whl", hash = "sha256:c84328219f56e97145734e881bfe2d9f14be56b573b9134150ed3395b5b12c8c", size = 1093516, upload-time = "2026-11-11T18:52:52Z" },
 ]
 
 [[package]]
 name = "pymysql"
 version = "1.1.0+aikido.2"
-source = { registry = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" }
-sdist = { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/pymysql/pymysql-1.1.0+aikido.2.tar.gz", hash = "sha512:f6a2c308d77e7cb63c2905f2dec358718c0eeda70c5f3282ac2e8861ae655d278c2cf0d6f8b3748386fb4ea633d75ddd0b909d0cee6bbd10ca6aa88d6521fe3e", size = 47308, upload-time = "2026-06-03T18:54:08.17Z" }
+source = { registry = "https://pypi.aikido.io/d31fc8ec94e6da07d30" }
+sdist = { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/pymysql/pymysql-1.1.0+aikido.2.tar.gz", hash = "sha256:3b72109d9bcf988ca8f563155f2b3dd7e1080659fecd60952743d3fa1b63c25e", size = 47308, upload-time = "2026-11-11T18:54:35Z" }
 wheels = [
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/pymysql/pymysql-1.1.0+aikido.2-py3-none-any.whl", hash = "sha512:b9b67cdaffffecc16284be1a3d8a679f40e4ea79fe8a6400faffd849f1eefcfa017c3872f4f93d5980c54509aeeb8fbedfc6183b7f6665eaf329e55199033432", size = 44897, upload-time = "2026-06-03T18:54:08.17Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/pymysql/pymysql-1.1.0+aikido.2-py3-none-any.whl", hash = "sha256:84c7b5bfaaff73e14fb14ed48462fa8d50c5e2fd280900c0dae5ae74fbba9a32", size = 44897, upload-time = "2026-11-11T18:54:33Z" },
 ]
 
 [[package]]
 name = "pynacl"
 version = "1.5.0+aikido.7"
-source = { registry = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" }
+source = { registry = "https://pypi.aikido.io/d31fc8ec94e6da07d30" }
 dependencies = [
     { name = "cffi" },
 ]
-sdist = { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/pynacl/PyNaCl-1.5.0+aikido.7.tar.gz", hash = "sha512:8361713570b890f52058035b8b8b0d07a1f7e2f182382ce06a2c2e7fd6c626bddca84082308795d1e9dbc9e07c324bd71df7790e7f332e97ec3d158fed5ad3e9", size = 3393877, upload-time = "2026-09-01T08:49:33.951Z" }
+sdist = { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/pynacl/PyNaCl-1.5.0+aikido.7.tar.gz", hash = "sha256:16c0e3c9a99179ab83d058b6c21819a7b30dc07e06b15f46ff70fedaf4085a48", size = 3393877, upload-time = "2026-11-11T18:55:07Z" }
 wheels = [
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/pynacl/PyNaCl-1.5.0+aikido.7-cp311-cp311-macosx_10_10_universal2.whl", hash = "sha512:6847a1f9b28392139e386fba119fb31fca33f7ec601ebcfe599c0da6e25a31945c742e9c6148dde94ba9ba922e0f6492f3d2648bd9d2aabfbb1362a40f8223ce", size = 413980, upload-time = "2026-09-01T08:49:31.964Z" },
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/pynacl/PyNaCl-1.5.0+aikido.7-cp311-cp311-manylinux_2_26_aarch64.manylinux_2_28_aarch64.whl", hash = "sha512:d2a4bb9d6621f6c08e9e5c1816d9462a94e8c3b703aff227dfe6bf7f94bfc5b89c3f840d9f30a3255335846b277db67d1bde42f047b33fb71ebb12e84464249f", size = 711224, upload-time = "2026-09-01T08:49:32.335Z" },
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/pynacl/PyNaCl-1.5.0+aikido.7-cp311-cp311-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl", hash = "sha512:1002c3d2230720efb8270d0155662f37b87bcc01c437b62e94dde3f3ddcaa69e137df5a3815fe104fa1ff4ec6f892cc402345790798baa3d3935146e78cc8006", size = 1202169, upload-time = "2026-09-01T08:49:32.658Z" },
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/pynacl/PyNaCl-1.5.0+aikido.7-cp311-cp311-musllinux_1_2_aarch64.whl", hash = "sha512:746e6b3b1daa95efa5643bc0e49eae03cca33e447ac9dcef98ca197c227cf089b68573ea0af0e6e33008cf2bc1e6963ba817704836c5ecd3837a77e63296e617", size = 770616, upload-time = "2026-09-01T08:49:33.048Z" },
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/pynacl/PyNaCl-1.5.0+aikido.7-cp311-cp311-musllinux_1_2_x86_64.whl", hash = "sha512:4d5194b29a62cf62ae12c8a1271839df3ced719a960833dd1e2591c2a3d08a583f81a376e664e3aa6c718a9839f9ec4b961f0d1ca702e1b70666818f80dc7b92", size = 1260663, upload-time = "2026-09-01T08:49:33.494Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/pynacl/PyNaCl-1.5.0+aikido.7-cp311-cp311-macosx_10_10_universal2.whl", hash = "sha256:8c475660c4f800dea8d38bd22c85d296c5c6a273e61519cf10444cb932948a26", size = 413980, upload-time = "2026-11-11T18:54:51Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/pynacl/PyNaCl-1.5.0+aikido.7-cp311-cp311-manylinux_2_26_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:cef832072da78cb3d74b3caaa1e9622e235c822ae450a59d567099fe43dec0a5", size = 711224, upload-time = "2026-11-11T18:54:53Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/pynacl/PyNaCl-1.5.0+aikido.7-cp311-cp311-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:89bb73862f951517b7ba12d52bfe350658f4c3a792ae1462329122d9856591e0", size = 1202169, upload-time = "2026-11-11T18:54:56Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/pynacl/PyNaCl-1.5.0+aikido.7-cp311-cp311-musllinux_1_2_aarch64.whl", hash = "sha256:b23fd0d477bcae8fed95ecdba45a062ee9e28393f27b2b80646a920f19af5169", size = 770616, upload-time = "2026-11-11T18:54:59Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/pynacl/PyNaCl-1.5.0+aikido.7-cp311-cp311-musllinux_1_2_x86_64.whl", hash = "sha256:93e2b51af1d97abce9d12d17978e9b5217cd2ad5ed31197900ae4ddeb01a7168", size = 1260663, upload-time = "2026-11-11T18:55:02Z" },
 ]
 
 [[package]]
@@ -1135,16 +1135,16 @@ wheels = [
 [[package]]
 name = "pypdf2"
 version = "3.0.1+aikido.2"
-source = { registry = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" }
-sdist = { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/pypdf2/pypdf2-3.0.1+aikido.2.tar.gz", hash = "sha512:631b5a427b7ce08ca72fb3768539c76701110ad05bd6d03ca705d78c1c9ab08374fee61df944f31ff14da24ce02c15bb6ad16ea6dcd946e420075daa98be1249", size = 216775, upload-time = "2026-06-03T18:57:34.249Z" }
+source = { registry = "https://pypi.aikido.io/d31fc8ec94e6da07d30" }
+sdist = { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/pypdf2/pypdf2-3.0.1+aikido.2.tar.gz", hash = "sha256:16c8e4a065bc2dc2f85c62ed0f2095eae8361ee9eb6dc381dafc7a4b3fc04287", size = 216775, upload-time = "2026-11-11T18:55:17Z" }
 wheels = [
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/pypdf2/pypdf2-3.0.1+aikido.2-py3-none-any.whl", hash = "sha512:ad3704ffa714a6ac2c70a9b746720564cbdfbb7095b44e1769d3a32076cf1344a930dbd502e31284dff65e70b8d622f7c78a1ddcc1d7343ee29b04840431f594", size = 232721, upload-time = "2026-06-03T18:57:34.249Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/pypdf2/pypdf2-3.0.1+aikido.2-py3-none-any.whl", hash = "sha256:a237cca8217f542fc3c31ef5ad79d879589ae0cac06fb42a1f0451b0aa005b4d", size = 232721, upload-time = "2026-11-11T18:55:15Z" },
 ]
 
 [[package]]
 name = "pytest"
 version = "9.0.2+aikido.3"
-source = { registry = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" }
+source = { registry = "https://pypi.aikido.io/d31fc8ec94e6da07d30" }
 dependencies = [
     { name = "colorama", marker = "sys_platform == 'win32'" },
     { name = "iniconfig" },
@@ -1152,52 +1152,52 @@ dependencies = [
     { name = "pluggy" },
     { name = "pygments" },
 ]
-sdist = { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/pytest/pytest-9.0.2+aikido.3.tar.gz", hash = "sha512:d2af03434cfc9fd072e263ef2c080fbba55bc2e499ff536bb11a408eb8a13fe2838c7b80a48d52c532b890a469f1ee9e529243dc406e063ec51e65da6c7a185f", size = 1569365, upload-time = "2026-07-07T08:42:11.016Z" }
+sdist = { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/pytest/pytest-9.0.2+aikido.3.tar.gz", hash = "sha256:87c438adaccbfb5a93e821029628c378e9364416c5b1e0f1515d3f5752fa2362", size = 1569365, upload-time = "2026-11-11T18:58:39Z" }
 wheels = [
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/pytest/pytest-9.0.2+aikido.3-py3-none-any.whl", hash = "sha512:603b7dc5ff9b8db86e56aa68fadb2f9173edcf185946d110acfd96eeca27cae7c5526b28ee7b05ec6c3d75fcb5fcfa52a2092ff7b936d19417f65ebfb6a2e7e6", size = 375135, upload-time = "2026-07-07T08:42:10.433Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/pytest/pytest-9.0.2+aikido.3-py3-none-any.whl", hash = "sha256:6762dc850787f46271369fa1dab32bd16c11e9badc08c0a649cca5a3d041c09e", size = 375135, upload-time = "2026-11-11T18:58:36Z" },
 ]
 
 [[package]]
 name = "python-dotenv"
 version = "1.2.1+aikido.3"
-source = { registry = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" }
-sdist = { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/python-dotenv/python_dotenv-1.2.1+aikido.3.tar.gz", hash = "sha512:77bcec6fcd796cf00c767a29ba3d71c5f6c2b06db64d7892ca96b0349e388b46a45ad203af925914ed860832880fdd09e2f8c4991395265ec23847d054aaa78b", size = 44520, upload-time = "2026-10-04T14:01:30.215Z" }
+source = { registry = "https://pypi.aikido.io/d31fc8ec94e6da07d30" }
+sdist = { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/python-dotenv/python_dotenv-1.2.1+aikido.3.tar.gz", hash = "sha256:41704e9e125e30bf0a9491621b27eb99e806a297fcdbeaf0548142bc48fc23d4", size = 44520, upload-time = "2026-11-11T18:59:02Z" }
 wheels = [
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/python-dotenv/python_dotenv-1.2.1+aikido.3-py3-none-any.whl", hash = "sha512:023a272f2cd2d145b96ec3eb6489cf8b37ebaca7a0d1ab8c1f661df761dd4acdad87b6ebc7123e6f4f88693a0946bdcd4f26172b0f4496b87f0da82e43b44282", size = 21627, upload-time = "2026-10-04T14:01:29.724Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/python-dotenv/python_dotenv-1.2.1+aikido.3-py3-none-any.whl", hash = "sha256:2469e575d31be55db97685946cddcb6e2ac6903137ec0d99da2ea5ec3397ed25", size = 21627, upload-time = "2026-11-11T18:59:00Z" },
 ]
 
 [[package]]
 name = "python-engineio"
 version = "4.13.1+aikido.1"
-source = { registry = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" }
+source = { registry = "https://pypi.aikido.io/d31fc8ec94e6da07d30" }
 dependencies = [
     { name = "simple-websocket" },
 ]
-sdist = { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/python-engineio/python_engineio-4.13.1+aikido.1.tar.gz", hash = "sha512:1f40dd13a1708d219d9cb1149ad04a1bf60b6a95ede79e55bd8b8f6ce681d11a8fad10e3d00633e7909802e875957da0876b9b2e2375c674203d439d0cd8d33c", size = 92595, upload-time = "2026-07-07T03:26:45.17Z" }
+sdist = { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/python-engineio/python_engineio-4.13.1+aikido.1.tar.gz", hash = "sha256:d28ffd8b7a15185a74cba83fd06ad5366fb50416f5739dbbac680998159b7c03", size = 92595, upload-time = "2026-11-11T18:59:07Z" }
 wheels = [
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/python-engineio/python_engineio-4.13.1+aikido.1-py3-none-any.whl", hash = "sha512:b527072bd27ec4633541096572bf61e2e6418b238a1794ca32fe56cf7ce819e1d12ad8bab23bdc8640074b944bc6435eab61c4763e0f5e49ec971059857ba65e", size = 60101, upload-time = "2026-07-07T03:26:44.667Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/python-engineio/python_engineio-4.13.1+aikido.1-py3-none-any.whl", hash = "sha256:f7f7b36b376cea613d2a3fdcd9e5639cfa2d182c2f7ef07140e8525ab2ee2409", size = 60101, upload-time = "2026-11-11T18:59:05Z" },
 ]
 
 [[package]]
 name = "python-multipart"
 version = "0.0.29+aikido.3"
-source = { registry = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" }
-sdist = { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/python-multipart/python_multipart-0.0.29+aikido.3.tar.gz", hash = "sha512:11b5c9390daf32dc82887e8ca673abbc403088c27e8ea11f41d4905cc9b558055c4879010c02f372ddab3a2c319a44308ce505073a5496035e36d3d63eeb0095", size = 47848, upload-time = "2026-08-17T09:57:27.255Z" }
+source = { registry = "https://pypi.aikido.io/d31fc8ec94e6da07d30" }
+sdist = { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/python-multipart/python_multipart-0.0.29+aikido.3.tar.gz", hash = "sha256:2d50cd06db9bcde152ef1773e5eb36d5e43025fe6e6074761f4b1af2f8b76962", size = 47848, upload-time = "2026-11-11T18:59:53Z" }
 wheels = [
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/python-multipart/python_multipart-0.0.29+aikido.3-py3-none-any.whl", hash = "sha512:6abda405f172ff1574e118152670207871d07729b729a80403689928a7898bfac0ac62de5f2d134f1b4cc946afa7126336c510b33a627ac6837dd23ecd2aea69", size = 29818, upload-time = "2026-08-17T09:57:26.832Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/python-multipart/python_multipart-0.0.29+aikido.3-py3-none-any.whl", hash = "sha256:6c4210f5cd95047d5214cd0bc4ca8f0f32309fb7791d456883929b3176fb1d7e", size = 29818, upload-time = "2026-11-11T18:59:51Z" },
 ]
 
 [[package]]
 name = "python-socketio"
 version = "5.16.1+aikido.1"
-source = { registry = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" }
+source = { registry = "https://pypi.aikido.io/d31fc8ec94e6da07d30" }
 dependencies = [
     { name = "bidict" },
     { name = "python-engineio" },
 ]
-sdist = { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/python-socketio/python_socketio-5.16.1+aikido.1.tar.gz", hash = "sha512:abc0a2ea50e76d84cd6b703fc72ce80d28b1aa813e5f696eb5568d8d06ca9bd8f6b5a6cf5750ce9ff3ecaee2168441b39fff0857eed99fa85662a4e060f28998", size = 128804, upload-time = "2026-07-07T08:36:27.236Z" }
+sdist = { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/python-socketio/python_socketio-5.16.1+aikido.1.tar.gz", hash = "sha256:c895109be673152ff41af08fe8f664291871c48765ad8fd2a43a4084151b132e", size = 128804, upload-time = "2026-11-11T18:59:18Z" }
 wheels = [
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/python-socketio/python_socketio-5.16.1+aikido.1-py3-none-any.whl", hash = "sha512:af261c659a7d17e26d0db2937a968c9bf40aaa192fc991d49a45cccaef0a653de12b6dd33d9bb110b53e534458517e2a72bd7c4275234cb302e6e098c56fbc89", size = 82244, upload-time = "2026-07-07T08:36:26.763Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/python-socketio/python_socketio-5.16.1+aikido.1-py3-none-any.whl", hash = "sha256:38f03812c3997384a767bb5859a0653efa742d6ed225df5d0ddc6dbea4cf1dc1", size = 82244, upload-time = "2026-11-11T18:59:15Z" },
 ]
 
 [[package]]
@@ -1217,10 +1217,10 @@ wheels = [
 [[package]]
 name = "setuptools"
 version = "79.0.1+aikido.2"
-source = { registry = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" }
-sdist = { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/setuptools/setuptools-79.0.1+aikido.2.tar.gz", hash = "sha512:f72745669e5478abf62f351bae1a1ec19d81ee161c6af107d2a09770b9855c48ecc7cc9a2b0d13938edb9c1fcb28beb4f8fcc6c9be35c821a5520257bd1b0b53", size = 1368125, upload-time = "2026-09-27T13:43:55.068Z" }
+source = { registry = "https://pypi.aikido.io/d31fc8ec94e6da07d30" }
+sdist = { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/setuptools/setuptools-79.0.1+aikido.2.tar.gz", hash = "sha256:d77d1cd096bf19812c5cdaca5aadd01fea87b31b94400d9a82dc7448a3edf8ec", size = 1368125, upload-time = "2026-11-11T19:03:10Z" }
 wheels = [
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/setuptools/setuptools-79.0.1+aikido.2-py3-none-any.whl", hash = "sha512:c5b88b1dedcdf0091dd88cd3abe676370a8d16bbdbce2ea20a4ab58bddd08b4dfaf8577e1ce625f71ad19fef64b0df03a0cb9609e3287e99ddabfa045159dc80", size = 1256502, upload-time = "2026-09-27T13:43:54.742Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/setuptools/setuptools-79.0.1+aikido.2-py3-none-any.whl", hash = "sha256:ad46372e454e874b2a1cc1342b23abbb3527371cf7a31d8f6d00027c303e37c9", size = 1256502, upload-time = "2026-11-11T19:03:08Z" },
 ]
 
 [[package]]
@@ -1255,30 +1255,30 @@ wheels = [
 
 [[package]]
 name = "soupsieve"
-version = "2.8.3+aikido.1"
-source = { registry = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" }
-sdist = { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/soupsieve/soupsieve-2.8.3+aikido.1.tar.gz", hash = "sha512:b3ea26cc6e62128f968de0ceb72ccdbf512423e72addb7fd8babea860dae47504ff5c046acaa622e24a75e408599eb8315882d678adabfc19d89b67af0a716d1", size = 134180, upload-time = "2026-07-17T04:15:27.009Z" }
+version = "2.8.3+aikido.2"
+source = { registry = "https://pypi.aikido.io/d31fc8ec94e6da07d30" }
+sdist = { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/soupsieve/soupsieve-2.8.3+aikido.2.tar.gz", hash = "sha256:2cf8d7b6019c4aee0572f6b7be20ce78f24b2d6e973c9a17e071342e23963c68", size = 126896, upload-time = "2026-11-16T11:24:39Z" }
 wheels = [
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/soupsieve/soupsieve-2.8.3+aikido.1-py3-none-any.whl", hash = "sha512:0f38af49a5ebb950aa0bebe560720575a6ce67644e6cba3b66021139a05d81889537445c50a533a62106f18df20b45b5a4989de9b93cdcc90dfe9e48a9bd3a0c", size = 48565, upload-time = "2026-07-17T04:15:26.145Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/soupsieve/soupsieve-2.8.3+aikido.2-py3-none-any.whl", hash = "sha256:d8c47b7e0e74fbff3ddc912ef04038713a6829972f84df987211ad870dc9782b", size = 38443, upload-time = "2026-11-16T11:24:39Z" },
 ]
 
 [[package]]
 name = "starlette"
 version = "1.3.0+aikido.1"
-source = { registry = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" }
+source = { registry = "https://pypi.aikido.io/d31fc8ec94e6da07d30" }
 dependencies = [
     { name = "anyio" },
     { name = "typing-extensions" },
 ]
-sdist = { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/starlette/starlette-1.3.0+aikido.1.tar.gz", hash = "sha512:b32ff492d57d44543fb173121b2a5e9bbe06c7a957060f6bac8b23718a8c8aa18dae98af8625f1a0ff3565dd8dea5f9661fd8d52ddb910596bf4f0749ce0adf4", size = 2708353, upload-time = "2026-07-06T13:04:30.343Z" }
+sdist = { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/starlette/starlette-1.3.0+aikido.1.tar.gz", hash = "sha256:4fa436f00b4bba3c7e98aadd210d5390a75ea6b726e69bd92c3a94b2e0fdf99f", size = 2708353, upload-time = "2026-11-11T19:12:34Z" }
 wheels = [
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/starlette/starlette-1.3.0+aikido.1-py3-none-any.whl", hash = "sha512:5daabff0bf1b7c686f08a87d9e1331af45659836ad83dfeb31c8599400cda6cb2690662a2c0039af57e76bd9ba853e4504b2737ceba78aa8298ff2b83b0f56f3", size = 73663, upload-time = "2026-07-06T13:04:29.275Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/starlette/starlette-1.3.0+aikido.1-py3-none-any.whl", hash = "sha256:560d9bf00eb199209928584031a6d5e605529b1e4af1fb4fafabc9f0592ed56a", size = 73663, upload-time = "2026-11-11T19:12:31Z" },
 ]
 
 [[package]]
 name = "telnyx"
 version = "4.88.1+aikido.2"
-source = { registry = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" }
+source = { registry = "https://pypi.aikido.io/d31fc8ec94e6da07d30" }
 dependencies = [
     { name = "anyio" },
     { name = "distro" },
@@ -1287,9 +1287,9 @@ dependencies = [
     { name = "sniffio" },
     { name = "typing-extensions" },
 ]
-sdist = { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/telnyx/telnyx-4.88.1+aikido.2.tar.gz", hash = "sha512:388f348aebf6109a0759a32a4a520be85f8f22b8f4a2fcace228cedefc0fa80a43361caa0be9271c6298c5b8de26df4723e7945ff62eed7b6c6c844ca01e9ea7", size = 1297900, upload-time = "2026-06-03T19:14:10.347Z" }
+sdist = { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/telnyx/telnyx-4.88.1+aikido.2.tar.gz", hash = "sha256:2cc002690f683cf515357e6cf160ab83908f3d9970c83366f273e54ef33f0b29", size = 1297900, upload-time = "2026-11-11T19:03:33Z" }
 wheels = [
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/telnyx/telnyx-4.88.1+aikido.2-py3-none-any.whl", hash = "sha512:8d1c4eb035b93ca18200466c0ce2f856051f6fe894f2a548d2b00ee03c9e0315c4616660591abba5107404e0050fa616882ec3de15a88c195f21d402a5f10008", size = 2302049, upload-time = "2026-06-03T19:14:10.347Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/telnyx/telnyx-4.88.1+aikido.2-py3-none-any.whl", hash = "sha256:4f63c1b65061c11a3271566242079357d57587f61b597586f953bbd71db7f92f", size = 2302049, upload-time = "2026-11-11T19:03:31Z" },
 ]
 
 [[package]]
@@ -1316,53 +1316,53 @@ wheels = [
 [[package]]
 name = "ujson"
 version = "5.12.1+aikido.3"
-source = { registry = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" }
-sdist = { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/ujson/ujson-5.12.1+aikido.3.tar.gz", hash = "sha512:9e1c567c7fe340567e2acaf5fd1e8102d829611a1fd9690134084ec757aa41c63623290633f2097f057a180590d088a00f24f69ebb01a8de25ad38acc64c578a", size = 7165649, upload-time = "2026-10-07T06:39:39.582Z" }
+source = { registry = "https://pypi.aikido.io/d31fc8ec94e6da07d30" }
+sdist = { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/ujson/ujson-5.12.1+aikido.3.tar.gz", hash = "sha256:58fec2381ac947e96bf32ba5c01f3d298f87ca63fdc53c164dccdb26a23e4257", size = 7165649, upload-time = "2026-11-11T19:08:43Z" }
 wheels = [
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/ujson/ujson-5.12.1+aikido.3-cp311-cp311-macosx_10_9_universal2.whl", hash = "sha512:7944e0cbe14ef00b69faeab78ab5aeea0939efa924549e0a58327c11998f205454caa9a7ec06cd8565f78c2884d3468e80f3f8059fd95bf44dc16096c636674b", size = 104130, upload-time = "2026-10-07T06:39:33.117Z" },
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/ujson/ujson-5.12.1+aikido.3-cp311-cp311-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl", hash = "sha512:b97503363c9faa34cccb055782cb8aec9664145ee9372f991d9ac1f88131fa5289f12e216282269e59e2969463725ab6b70cc569960526e940a82756d051adac", size = 58263, upload-time = "2026-10-07T06:39:33.882Z" },
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/ujson/ujson-5.12.1+aikido.3-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl", hash = "sha512:f2647b958c59e9590b5a650b28ef97df6e3184ddf37bb35842f14116b2e811f163f741185534ad62faebf2602c65a368b45548e75ece8119c6741ae7ea08cd62", size = 57874, upload-time = "2026-10-07T06:39:34.169Z" },
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/ujson/ujson-5.12.1+aikido.3-cp311-cp311-musllinux_1_2_aarch64.whl", hash = "sha512:8c44b165ff2d6917703f8784f777583ca6d73de24ba3bfa78affedad3af0c0432d489ee209268d8fa54a585c0bc0a5c310282a15ad76bd22ac397428d57a7d32", size = 1042708, upload-time = "2026-10-07T06:39:34.389Z" },
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/ujson/ujson-5.12.1+aikido.3-cp311-cp311-musllinux_1_2_x86_64.whl", hash = "sha512:382450c6ca67b2922a1d8dc8ca1dbac123ea3ad0d72e0494e6d8a0eb71e8223a4019179b9656c854b2377efa31c3d87f4fbe87202ef09cc6f0d3d39326b4d3c8", size = 1092310, upload-time = "2026-10-07T06:39:34.607Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/ujson/ujson-5.12.1+aikido.3-cp311-cp311-macosx_10_9_universal2.whl", hash = "sha256:455296ed4f2c50586c2f84039c3fb844cfff151f83ebfc0814b8f5f68eab15b5", size = 104130, upload-time = "2026-11-11T19:07:51Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/ujson/ujson-5.12.1+aikido.3-cp311-cp311-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:4eb221140f84f43adfc75e898034f4bdda0a2153cca934ac4608695d29dee5f1", size = 58263, upload-time = "2026-11-11T19:07:53Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/ujson/ujson-5.12.1+aikido.3-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:a96247a52a76bf945f4e3f9cc80fd1a6828cc708acba16822297736d92d4094e", size = 57874, upload-time = "2026-11-11T19:07:55Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/ujson/ujson-5.12.1+aikido.3-cp311-cp311-musllinux_1_2_aarch64.whl", hash = "sha256:c315a8e5415b2e7d3f81e9bd3161eb21a5d0b45d018d0ac7e5e6988930e09c6c", size = 1042708, upload-time = "2026-11-11T19:07:58Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/ujson/ujson-5.12.1+aikido.3-cp311-cp311-musllinux_1_2_x86_64.whl", hash = "sha256:41fdc802a230031954a398f86064b34cbc7a065f9de3fa1196e2b07f8edd3b34", size = 1092310, upload-time = "2026-11-11T19:08:04Z" },
 ]
 
 [[package]]
 name = "urllib3"
-version = "2.0.7"
-source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/af/47/b215df9f71b4fdba1025fc05a77db2ad243fa0926755a52c5e71659f4e3c/urllib3-2.0.7.tar.gz", hash = "sha256:c97dfde1f7bd43a71c8d2a58e369e9b2bf692d1334ea9f9cae55add7d0dd0f84", size = 282546, upload-time = "2023-10-17T17:46:50.542Z" }
+version = "2.0.7+aikido.6"
+source = { registry = "https://pypi.aikido.io/d31fc8ec94e6da07d30" }
+sdist = { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/urllib3/urllib3-2.0.7+aikido.6.tar.gz", hash = "sha256:89a1690829c5f18143f052775983a02566d426ba4f70c4308fcc7f48a445d3d0", size = 292727, upload-time = "2026-11-11T19:10:01Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/d2/b2/b157855192a68541a91ba7b2bbcb91f1b4faa51f8bae38d8005c034be524/urllib3-2.0.7-py3-none-any.whl", hash = "sha256:fdb6d215c776278489906c2f8916e6e7d4f5a9b602ccbcfdf7f016fc8da0596e", size = 124213, upload-time = "2023-10-17T17:46:48.538Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/urllib3/urllib3-2.0.7+aikido.6-py3-none-any.whl", hash = "sha256:5e0b4e2a52c1a7751279aa332f2636e199cbb39d98d4aa14b1937cad27ed2d61", size = 126749, upload-time = "2026-11-11T19:09:59Z" },
 ]
 
 [[package]]
 name = "uv"
 version = "0.11.11+aikido.1"
-source = { registry = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" }
-sdist = { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/uv/uv-0.11.11+aikido.1.tar.gz", hash = "sha512:498cd2db4917322f3713857b01ba8944bd1736a3075c1239be9519f44c137bc3faf89b15bd2e4602ef5eb152d1bd26eb951c139906a54ec0248c2d5954ea307f", size = 4162928, upload-time = "2026-08-03T11:14:32.606Z" }
+source = { registry = "https://pypi.aikido.io/d31fc8ec94e6da07d30" }
+sdist = { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/uv/uv-0.11.11+aikido.1.tar.gz", hash = "sha256:d49a3516a1cfedd182221cb807cf2e9ea9b795492c2d90929eed26db0610517b", size = 4162928, upload-time = "2026-11-11T19:05:06Z" }
 wheels = [
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/uv/uv-0.11.11+aikido.1-py3-none-linux_x86_64.whl", hash = "sha512:039aee8d138ba4039888fd6cc96d5625b3bd0486cc7b1253bf189f9240e7bf6a6a7cb6571fb158a8b9ef9a9f89d5de3be21273d7bc6c9b4213bde97fcabe5bcb", size = 24004388, upload-time = "2026-08-03T11:14:31.991Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/uv/uv-0.11.11+aikido.1-py3-none-linux_x86_64.whl", hash = "sha256:ba8b5bf0b45a918539fe512184d50419e570ab5c800db4b85ba415a37aa26027", size = 24004388, upload-time = "2026-11-11T19:05:03Z" },
 ]
 
 [[package]]
 name = "werkzeug"
 version = "3.1.3+aikido.4"
-source = { registry = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" }
+source = { registry = "https://pypi.aikido.io/d31fc8ec94e6da07d30" }
 dependencies = [
     { name = "markupsafe" },
 ]
-sdist = { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/werkzeug/werkzeug-3.1.3+aikido.4.tar.gz", hash = "sha512:60a771f2ec9310b7e5a06521cbc96153471a21a422738e2c943001cb62a275316bac17dde3171ea79b7d3e3760e63cd41e7a9ca1a6425fc5ff6609a74255fe7a", size = 816838, upload-time = "2026-06-03T19:09:20.612Z" }
+sdist = { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/werkzeug/werkzeug-3.1.3+aikido.4.tar.gz", hash = "sha256:5dee7c7ba7ac3a08dbfef4e3b7a79c371128620e140fc1ecbb7f334e9dd8d29f", size = 816838, upload-time = "2026-11-11T19:09:37Z" }
 wheels = [
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/werkzeug/werkzeug-3.1.3+aikido.4-py3-none-any.whl", hash = "sha512:777463e685dc14a1ad4dc4133074a7bbfb2c2d081ca9b00103fc0d0633469cfe3e1f3c0bbf64ef32f1dec82b332c2202188f34bce6fe4b8fce55ff0de461029c", size = 224836, upload-time = "2026-06-03T19:09:20.612Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/werkzeug/werkzeug-3.1.3+aikido.4-py3-none-any.whl", hash = "sha256:206cd8602ad29155e27754f226933fd5ed7d31cf2119675a3564a6e5f351c039", size = 224836, upload-time = "2026-11-11T19:09:34Z" },
 ]
 
 [[package]]
 name = "wheel"
 version = "0.45.1+aikido.6"
-source = { registry = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" }
-sdist = { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/wheel/wheel-0.45.1+aikido.6.tar.gz", hash = "sha512:decd63db1a3d5307c39911d5572795d3a9dfec0710376c409ec273133cf8987ebb2604af712207f530f9e5d4bbdee3a9b538e7416645fc0ecbc1c03af5135bb4", size = 108554, upload-time = "2026-09-28T10:46:20.565Z" }
+source = { registry = "https://pypi.aikido.io/d31fc8ec94e6da07d30" }
+sdist = { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/wheel/wheel-0.45.1+aikido.6.tar.gz", hash = "sha256:4d3b1ff2d8539ad28c41825fdcf7c9177617f98aec7e7095688fbb1c685dcbcb", size = 108554, upload-time = "2026-11-11T19:09:59Z" }
 wheels = [
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/wheel/wheel-0.45.1+aikido.6-py3-none-any.whl", hash = "sha512:0526dd8880f43cff843dba956a78a5167b6716d6683fd96587f5fdd4821188cd9ca54698d50494f39e6f5428f559e869d3cb43a324bba7c97bb8b2f9762a6492", size = 72638, upload-time = "2026-09-28T10:46:20.378Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/wheel/wheel-0.45.1+aikido.6-py3-none-any.whl", hash = "sha256:f1d82e72fa25052c1ad354bd8e92e98a641f5fcd0af55b78a39d66694650d266", size = 72638, upload-time = "2026-11-11T19:09:56Z" },
 ]
 
 [[package]]
@@ -1399,8 +1399,8 @@ wheels = [
 [[package]]
 name = "zipp"
 version = "3.17.0+aikido.2"
-source = { registry = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/" }
-sdist = { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/zipp/zipp-3.17.0+aikido.2.tar.gz", hash = "sha512:7574cbcb1f2e1d93c5fae8e9ac9d9b7e35a1fcd41c442f72a1bc575633979d50cebfe463e5a1c0b32e091d365c6b40ac3b55d79ce445e77d46316951be2840cf", size = 21054, upload-time = "2026-06-03T19:08:10.774Z" }
+source = { registry = "https://pypi.aikido.io/d31fc8ec94e6da07d30" }
+sdist = { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/zipp/zipp-3.17.0+aikido.2.tar.gz", hash = "sha256:5832b110c15f54501be2bfd18b3f2e8f65692f80f5095f1fb9e48d970ef2ae0c", size = 21054, upload-time = "2026-11-11T19:10:15Z" }
 wheels = [
-    { url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/packages/zipp/zipp-3.17.0+aikido.2-py3-none-any.whl", hash = "sha512:770330369f6b574b014fb33752173e4e766790335b7784f47a1dfa1be0544e285b4dd3c955fd06ba2e7a24a75126a3b6525243dcee515057c5c1507d18858594", size = 8190, upload-time = "2026-06-03T19:08:10.774Z" },
+    { url = "https://pypi.aikido.io/d31fc8ec94e6da07d30/packages/zipp/zipp-3.17.0+aikido.2-py3-none-any.whl", hash = "sha256:f710a6db365984337a4279642cf7a758a584fa1ca2a07a758b4b5eacefb502a5", size = 8190, upload-time = "2026-11-11T19:10:13Z" },
 ]
