@@ -31,7 +31,7 @@ dependencies = [
     "joserfc==1.6.7+aikido.1",
     "jwcrypto==1.4+aikido.2",
     "lxml==6.0.4+aikido.5",
-    "markdown==3.4.4+aikido.1",
+    "markdown==3.4.4+aikido.2",
     "marshmallow==3.21.3+aikido.1",
     "multipart==1.2.1+aikido.2",
     "numexpr==2.8.4+aikido.4",
@@ -39,7 +39,7 @@ dependencies = [
     "orjson==3.11.5+aikido.4",
     "paramiko==2.8.1+aikido.1",
     "pdfminer.six==20240706+aikido.2",
-    "pillow==12.2.0+aikido.7",
+    "pillow==12.2.0+aikido.10",
     "protobuf==6.31.1+aikido.5",
     "pyasn1==0.6.3+aikido.3",
     "pydantic-settings==2.14.0+aikido.1",
@@ -52,11 +52,11 @@ dependencies = [
     "python-multipart==0.0.29+aikido.3",
     "python-socketio==5.16.1+aikido.1",
     "setuptools==79.0.1+aikido.2",
-    "soupsieve==2.8.3+aikido.1",
+    "soupsieve==2.8.3+aikido.2",
     "starlette==1.3.0+aikido.1",
     "telnyx==4.88.1+aikido.2",
     "ujson==5.12.1+aikido.3",
-    "urllib3==2.0.7",
+    "urllib3==2.0.7+aikido.6",
     "werkzeug==3.1.3+aikido.4",
     "wheel==0.45.1+aikido.6",
     "zipp==3.17.0+aikido.2",
@@ -72,60 +72,66 @@ name = "aikido"
 url = "https://pypi-staging.aikido.io/1f8edf5e23989a796bf/simple/"
 explicit = true
 
+[[tool.uv.index]]
+name = "aikido-pypi-repo"
+url = "https://pypi.aikido.io/d31fc8ec94e6da07d30"
+explicit = true
+
 [tool.uv.sources]
-"markdown-it-py" = { index = "aikido" }
-"msgpack" = { index = "aikido" }
-"pip" = { index = "aikido" }
-"pygments" = { index = "aikido" }
-"ddtrace" = { index = "aikido" }
-"uv" = { index = "aikido" }
-"aiomysql" = { index = "aikido" }
-"asteval" = { index = "aikido" }
-"authlib" = { index = "aikido" }
-"black" = { index = "aikido" }
-"brotli" = { index = "aikido" }
-"certifi" = { index = "aikido" }
-"cryptography" = { index = "aikido" }
-"ecdsa" = { index = "aikido" }
-"eventlet" = { index = "aikido" }
-"filelock" = { index = "aikido" }
-"flask" = { index = "aikido" }
-"flask-cors" = { index = "aikido" }
-"future" = { index = "aikido" }
-"h11" = { index = "aikido" }
-"h2" = { index = "aikido" }
-"httplib2" = { index = "aikido" }
-"idna" = { index = "aikido" }
-"jaraco.context" = { index = "aikido" }
-"jinja2" = { index = "aikido" }
-"joserfc" = { index = "aikido" }
-"jwcrypto" = { index = "aikido" }
-"lxml" = { index = "aikido" }
-"markdown" = { index = "aikido" }
-"marshmallow" = { index = "aikido" }
-"multipart" = { index = "aikido" }
-"numexpr" = { index = "aikido" }
-"opentelemetry-instrumentation" = { index = "aikido" }
-"orjson" = { index = "aikido" }
-"paramiko" = { index = "aikido" }
-"pdfminer.six" = { index = "aikido" }
-"pillow" = { index = "aikido" }
-"protobuf" = { index = "aikido" }
-"pyasn1" = { index = "aikido" }
-"pydantic-settings" = { index = "aikido" }
-"pymysql" = { index = "aikido" }
-"pynacl" = { index = "aikido" }
-"pypdf2" = { index = "aikido" }
-"pytest" = { index = "aikido" }
-"python-dotenv" = { index = "aikido" }
-"python-engineio" = { index = "aikido" }
-"python-multipart" = { index = "aikido" }
-"python-socketio" = { index = "aikido" }
-"setuptools" = { index = "aikido" }
-"soupsieve" = { index = "aikido" }
-"starlette" = { index = "aikido" }
-"telnyx" = { index = "aikido" }
-"ujson" = { index = "aikido" }
-"werkzeug" = { index = "aikido" }
-"wheel" = { index = "aikido" }
-"zipp" = { index = "aikido" }
+"markdown-it-py" = { index = "aikido-pypi-repo" }
+"msgpack" = { index = "aikido-pypi-repo" }
+"pip" = { index = "aikido-pypi-repo" }
+"pygments" = { index = "aikido-pypi-repo" }
+"ddtrace" = { index = "aikido-pypi-repo" }
+"uv" = { index = "aikido-pypi-repo" }
+"aiomysql" = { index = "aikido-pypi-repo" }
+"asteval" = { index = "aikido-pypi-repo" }
+"authlib" = { index = "aikido-pypi-repo" }
+"black" = { index = "aikido-pypi-repo" }
+"brotli" = { index = "aikido-pypi-repo" }
+"certifi" = { index = "aikido-pypi-repo" }
+"cryptography" = { index = "aikido-pypi-repo" }
+"ecdsa" = { index = "aikido-pypi-repo" }
+"eventlet" = { index = "aikido-pypi-repo" }
+"filelock" = { index = "aikido-pypi-repo" }
+"flask" = { index = "aikido-pypi-repo" }
+"flask-cors" = { index = "aikido-pypi-repo" }
+"future" = { index = "aikido-pypi-repo" }
+"h11" = { index = "aikido-pypi-repo" }
+"h2" = { index = "aikido-pypi-repo" }
+"httplib2" = { index = "aikido-pypi-repo" }
+"idna" = { index = "aikido-pypi-repo" }
+"jaraco.context" = { index = "aikido-pypi-repo" }
+"jinja2" = { index = "aikido-pypi-repo" }
+"joserfc" = { index = "aikido-pypi-repo" }
+"jwcrypto" = { index = "aikido-pypi-repo" }
+"lxml" = { index = "aikido-pypi-repo" }
+"markdown" = { index = "aikido-pypi-repo" }
+"marshmallow" = { index = "aikido-pypi-repo" }
+"multipart" = { index = "aikido-pypi-repo" }
+"numexpr" = { index = "aikido-pypi-repo" }
+"opentelemetry-instrumentation" = { index = "aikido-pypi-repo" }
+"orjson" = { index = "aikido-pypi-repo" }
+"paramiko" = { index = "aikido-pypi-repo" }
+"pdfminer.six" = { index = "aikido-pypi-repo" }
+"pillow" = { index = "aikido-pypi-repo" }
+"protobuf" = { index = "aikido-pypi-repo" }
+"pyasn1" = { index = "aikido-pypi-repo" }
+"pydantic-settings" = { index = "aikido-pypi-repo" }
+"pymysql" = { index = "aikido-pypi-repo" }
+"pynacl" = { index = "aikido-pypi-repo" }
+"pypdf2" = { index = "aikido-pypi-repo" }
+"pytest" = { index = "aikido-pypi-repo" }
+"python-dotenv" = { index = "aikido-pypi-repo" }
+"python-engineio" = { index = "aikido-pypi-repo" }
+"python-multipart" = { index = "aikido-pypi-repo" }
+"python-socketio" = { index = "aikido-pypi-repo" }
+"setuptools" = { index = "aikido-pypi-repo" }
+"soupsieve" = { index = "aikido-pypi-repo" }
+"starlette" = { index = "aikido-pypi-repo" }
+"telnyx" = { index = "aikido-pypi-repo" }
+"ujson" = { index = "aikido-pypi-repo" }
+"urllib3" = { index = "aikido-pypi-repo" }
+"werkzeug" = { index = "aikido-pypi-repo" }
+"wheel" = { index = "aikido-pypi-repo" }
+"zipp" = { index = "aikido-pypi-repo" }
